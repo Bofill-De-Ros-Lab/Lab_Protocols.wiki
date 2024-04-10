@@ -13,6 +13,8 @@ Welcome to the Lab_Protocols wiki!
 ## RNA protocols
 * RNA extraction
 * Northen blot
+* CLIP library preparation
+* miRNA-seq library preparation
 
 ## Cell culture
 * Cell passage
