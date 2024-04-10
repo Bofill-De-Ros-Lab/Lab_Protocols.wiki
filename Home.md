@@ -8,6 +8,7 @@ Welcome to the Lab_Protocols wiki!
 
 ## Protein protocols
 * Protein extraction
+* Protein quantification
 * Western blot
 
 ## RNA protocols
