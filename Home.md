@@ -1,27 +1,27 @@
 Welcome to the Lab_Protocols wiki!
 
 ## Molecular cloning
-PCR
-[Oligo cloning (ssDNA and Gblocks)](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Oligo-cloning)
-[Competent cells](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Competent-cells)
-[LB Media](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/LB-Media)
+* PCR
+* [Oligo cloning (ssDNA and Gblocks)](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Oligo-cloning)
+* [Competent cells](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Competent-cells)
+* [LB Media](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/LB-Media)
 
 ## Protein protocols
-Protein extraction
-Western blot
+* Protein extraction
+* Western blot
 
 ## RNA protocols
-RNA extraction
-Northen blot
+* RNA extraction
+* Northen blot
 
 ## Cell culture
-Cell passage
-Freeze cells for storage
+* Cell passage
+* Freeze cells for storage
 Cell transformation with cationic lipics
 
 ## Dry lab
-[Alphafold for Multimers](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Alphafold-for-Multimers)
-[RFDiffusion for Protein Design](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RFDiffusion-for-Protein-Design)
+* [Alphafold for Multimers](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Alphafold-for-Multimers)
+* [RFDiffusion for Protein Design](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RFDiffusion-for-Protein-Design)
 
 
 
