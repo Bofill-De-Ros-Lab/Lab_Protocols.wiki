@@ -1,7 +1,8 @@
 Welcome to the Lab_Protocols wiki!
 
 ## Molecular cloning
-* PCR
+* PCR design for genomic and cDNA cloning
+* PCR design for mutagenesis
 * [Oligo cloning (ssDNA and Gblocks)](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Oligo-cloning)
 * [Competent cells](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Competent-cells)
 * [LB Media](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/LB-Media)
