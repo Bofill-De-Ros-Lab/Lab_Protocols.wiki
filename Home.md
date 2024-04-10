@@ -6,6 +6,7 @@ Welcome to the Lab_Protocols wiki!
 * [Oligo cloning (ssDNA and Gblocks)](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Oligo-cloning)
 * [Competent cells](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Competent-cells)
 * [LB Media](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/LB-Media)
+* Agar plates
 
 ## Protein protocols
 * Protein extraction
