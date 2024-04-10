@@ -2,7 +2,7 @@ https://bitesizebio.com/30145/chemically-competent-cells/
 I once had the terrible experience of not being able to run an assay because I ran out of my stock of chemically transformation-competent Escherichia coli (E. coli). From that day, I learned to make my own chemically competent cells in the lab.
 I recommend that everyone makes their own stash of chemically competent cells for three simple reasons. First, every molecular biologist should learn how to do it. Second, it is very straightforward. Third, it will save you money and prevent emergency situations.
 Today, I will tell you how to make a DIY stock of chemically competent E. coli, the workhorse in the molecular biology laboratory.
-## Things You’ll Need
+### Things You’ll Need
 * Fresh overnight culture of any E. coli strain grown in LB broth.
 * Sterile centrifuge tubes (e.g., for Beckman JA-17 rotor). Falcon tubes also work great.
 * A spectrometer for reading the optical density of E. coli.
@@ -10,13 +10,11 @@ Today, I will tell you how to make a DIY stock of chemically competent E. coli, 
 * Sterile, ice-cold CaCl2 at 100 mM with 15 % v/v glycerol.
 * Sterile Eppendorf tubes.
 
-## What Are Chemically Competent Cells?
+### What Are Chemically Competent Cells?
 Chemically competent cells are basically bacteria that have been treated with chemicals to enable the bugs to take up exogenous plasmid DNA when the situation requires (your experiment).
 The process of getting plasmids into bugs is called transformation, and chemically competent cells are transformed via heat shock.
 And how do you make E. coli happy to take in foreign plasmids? You see, these little bugs do not normally just gobble up any foreign substances (plasmids included) for no reason. The trick is to disrupt (activate) the cell membrane of the E. coli so that the plasmid will be able to move across it into the cell.
 The state of being able to take in exogenous DNA is called competency. (A) The cell membrane is intact and impermeable to exogenous DNA, including plasmid DNA. The cells are incompetent. (B) As a result of the chemical treatment, the integrity of the cell membrane is impaired to yield chemically competent cells.
-
-***
 
 To prepare chemically competent cells, you need to grow a batch of E. coli from a small volume and subculture them. Then, collect the E. coli when they are actively dividing (during logarithmic growth). Because the population is in synchrony during logarithmic growth, the E. coli will be best prepared to become transformation competent.
 So, collecting the cells during log-phase growth is crucial.
