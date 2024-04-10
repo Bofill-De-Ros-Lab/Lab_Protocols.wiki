@@ -22,7 +22,7 @@ Cell transformation with cationic lipics
 ## Dry lab
 * [Alphafold for Multimers](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Alphafold-for-Multimers)
 * [RFDiffusion for Protein Design](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RFDiffusion-for-Protein-Design)
-
+* [RNA hybrid functions](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RNA-hybrid-functions)
 
 
 
