@@ -23,6 +23,7 @@ Welcome to the Lab_Protocols wiki!
 * Cell passage
 * Freeze cells for storage
 * Cell transformation with cationic lipics
+* Inhibition of NHEJ pathway for knock in via HDR
 
 ## Dry lab
 * Pymol
