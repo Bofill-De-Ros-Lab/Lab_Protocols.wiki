@@ -1,4 +1,4 @@
-https://bitesizebio.com/30145/chemically-competent-cells/
+
 I once had the terrible experience of not being able to run an assay because I ran out of my stock of chemically transformation-competent Escherichia coli (E. coli). From that day, I learned to make my own chemically competent cells in the lab.
 I recommend that everyone makes their own stash of chemically competent cells for three simple reasons. First, every molecular biologist should learn how to do it. Second, it is very straightforward. Third, it will save you money and prevent emergency situations.
 Today, I will tell you how to make a DIY stock of chemically competent E. coli, the workhorse in the molecular biology laboratory.
@@ -14,46 +14,33 @@ Today, I will tell you how to make a DIY stock of chemically competent E. coli, 
 Chemically competent cells are basically bacteria that have been treated with chemicals to enable the bugs to take up exogenous plasmid DNA when the situation requires (your experiment).
 The process of getting plasmids into bugs is called transformation, and chemically competent cells are transformed via heat shock.
 And how do you make E. coli happy to take in foreign plasmids? You see, these little bugs do not normally just gobble up any foreign substances (plasmids included) for no reason. The trick is to disrupt (activate) the cell membrane of the E. coli so that the plasmid will be able to move across it into the cell.
-The state of being able to take in exogenous DNA is called competency. (A) The cell membrane is intact and impermeable to exogenous DNA, including plasmid DNA. The cells are incompetent. (B) As a result of the chemical treatment, the integrity of the cell membrane is impaired to yield chemically competent cells.
+> The state of being able to take in exogenous DNA is called competency. (A) The cell membrane is intact and impermeable to exogenous DNA, including plasmid DNA. The cells are incompetent. (B) As a result of the chemical treatment, the integrity of the cell membrane is impaired to yield chemically competent cells.
 
-To prepare chemically competent cells, you need to grow a batch of E. coli from a small volume and subculture them. Then, collect the E. coli when they are actively dividing (during logarithmic growth). Because the population is in synchrony during logarithmic growth, the E. coli will be best prepared to become transformation competent.
-So, collecting the cells during log-phase growth is crucial.
-Also, when making a batch of chemically competent E. coli, we don’t add any antibiotics to the growth medium. This is because we are not amplifying any plasmids, which are what confer antibiotic resistance to the E. coli cells in the lab. So, take care with your sterile technique so as not to contaminate the cells during preparation.
-After collection, treat the little bugs with a series of cold, salty buffer washes to render the membrane semi-permeable to plasmid DNA.
-Aliquot the cells out, freeze them down at -80 °C, and hey presto! Your own batch of chemically competent cells.
-A DIY Competent Cell Protocol
+* To prepare chemically competent cells, you need to grow a batch of E. coli from a small volume and subculture them. Then, collect the E. coli when they are actively dividing (during logarithmic growth). Because the population is in synchrony during logarithmic growth, the E. coli will be best prepared to become transformation competent. So, collecting the cells during log-phase growth is crucial.
+* Also, when making a batch of chemically competent E. coli, we don’t add any antibiotics to the growth medium. This is because we are not amplifying any plasmids, which are what confer antibiotic resistance to the E. coli cells in the lab. So, take care with your sterile technique so as not to contaminate the cells during preparation.
+* After collection, treat the little bugs with a series of cold, salty buffer washes to render the membrane semi-permeable to plasmid DNA.
+* Aliquot the cells out, freeze them down at -80 °C, and hey presto! Your own batch of chemically competent cells.
+
+### A DIY Competent Cell Protocol
 Here is a simple, step-by-step protocol to enable you to prepare your own chemically competent cells in the lab: [1]
-Go and prepare everything table 1 below and put it all in the fridge.
-Innoculate 10 mL of sterile LB with your desired E. coli strain. Culture overnight at 37 °C with shaking at 200 rpm.
-Reinnoculate 1 mL of the overnight culture into 99 mL of sterile LB and culture at 37 °C with shaking at 200 rpm until an Optical Density at 600 nm (OD600) of 0.3 – 0.5 (mid log phase) is reached.
-Split the 100 mL culture equally between sterile centrifuge tubes and collect the cells by centrifugation for 10 minutes at ~ 7000 rpm at 4 °C. Discard the supernatant and use a P200 pipette to remove any drops that remain.
-Add 20 mL of sterile, ice-cold 100 mM CaCl2 to each cell pellet and gently resuspend the cells. Allow the resuspended cells to chill on ice for ~ 15 minutes.
-Collect the washed cells by centrifugation for 10 minutes at ~ 7000 rpm at 4 °C and discard the supernatant.
-Add 5 mL of sterile, ice-cold 100 mM CaCl2 supplemented with 15 % v/v glycerol to each cell pellet and gently resuspend them.
-Divide the resuspended cells into 50 μL aliquots in sterile, ice-cold Eppendorf tubes.
-Store the chemically competent cells at -80 °C. They should remain competent for at least 1 year.
-Quantify the transformation efficiency of your chemically competent cells by transforming them with a known amount (say 1 µL of 10 – 50 ng/µL) of plasmid that contains a positive selection marker and count the number of transformant colonies.
-Table 1. Solutions to prepare chemically competent cells.
-Components for →
-1 M CaCl2
-100 mM CaCl2
-100 mM CaCl2 with 15 % v/v glycerol
-Anhydrous CaCl2
-11.1 g
--
--
-1 M CaCl2
--
-10 mL
-12 mL
-Glycerol
--
--
-18 mL
-Water
-100 mL
-90 mL
-90 mL
+1. Go and prepare everything table 1 below and put it all in the fridge.
+2. Innoculate 10 mL of sterile LB with your desired E. coli strain. Culture overnight at 37 °C with shaking at 200 rpm.
+3. Reinnoculate 1 mL of the overnight culture into 99 mL of sterile LB and culture at 37 °C with shaking at 200 rpm until an Optical Density at 600 nm (OD600) of 0.3 – 0.5 (mid log phase) is reached.
+4. Split the 100 mL culture equally between sterile centrifuge tubes and collect the cells by centrifugation for 10 minutes at ~ 7000 rpm at 4°C. Discard the supernatant and use a P200 pipette to remove any drops that remain.
+5. Add 20 mL of sterile, ice-cold 100 mM CaCl2 to each cell pellet and gently resuspend the cells. Allow the resuspended cells to chill on ice for ~ 15 minutes.
+6. Collect the washed cells by centrifugation for 10 minutes at ~ 7000 rpm at 4 °C and discard the supernatant.
+7. Add 5 mL of sterile, ice-cold 100 mM CaCl2 supplemented with 15 % v/v glycerol to each cell pellet and gently resuspend them.
+8. Divide the resuspended cells into 50 μL aliquots in sterile, ice-cold Eppendorf tubes.
+9. Store the chemically competent cells at -80 °C. They should remain competent for at least 1 year.
+10. Quantify the transformation efficiency of your chemically competent cells by transforming them with a known amount (say 1 µL of 10 – 50 ng/µL) of plasmid that contains a positive selection marker and count the number of transformant colonies.
+
+### Table 1. Solutions to prepare chemically competent cells.
+| Components for →| 1 M CaCl2 | 100 mM CaCl2 | 100 mM CaCl2 with 15 % v/v glycerol |
+| ----------------| --------- | ------------ | ----------------------------------- |
+| Anhydrous CaCl2 | 11.1 g    |              |                                     |
+| 1 M CaCl2       |           | 10 mL        | 12 mL                               |
+| Glycerol        |           |              | 18 mL                               |
+| Water           | 100 mL    | 90 mL        | 90 mL                               |
 
 ## Before You Get Started…
 We all know that a clear protocol doesn’t always translate to an easy workflow and that insider wisdom goes a long way. Here are some useful pointers:
@@ -71,3 +58,4 @@ Originally published August 2016. Reviewed and updated November 2021.
 
 **References**
 Chang A et al. (2017) Preparation of calcium competent Escherichia coli and heat-shock transformation. JEMI Methods 1:22–25
+https://bitesizebio.com/30145/chemically-competent-cells/
