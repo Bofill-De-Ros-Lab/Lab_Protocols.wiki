@@ -48,7 +48,7 @@ _**Do not heat inactivate. Heat inactivation dramatically reduces transformation
 ***
 
 ### Gblock Infusion cloning
-1. Dilute gblock(500bp) into 25ng/ul in TE buffer
+1. Dilute gblock (500bp) into 25ng/ul in TE buffer
 2. Proceed to Infusion reaction
 
 | Reagent    | Units |
