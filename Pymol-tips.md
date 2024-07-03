@@ -1,8 +1,13 @@
 > ### Import a published structure
 1. Example 1: structure of DROSHA `fetch 5B16`
-1. Example 2: structure of AGO2 `fetch 4f3t`
+2. Example 2: structure of AGO2 `fetch 4f3t`
 
+> ### Import predictions from AF2
+1. Install plugin from [https://github.com/APAJanssen/Alphafold2import](https://github.com/APAJanssen/Alphafold2import)
+2. `fetchAF2 Q9P2E3`
+3. `fetchAF2 uniprot1 uniprot2 ... uniprotN, name1 name2 ... nameN`
 
+```
 http://missense3d.bc.ic.ac.uk/~missense3d/
 
 # set display --> background --> white
@@ -76,4 +81,5 @@ set all_states, off
 split_states object 
 Actions > align > all to this
 
- NUCPLOT software
+NUCPLOT software
+```
