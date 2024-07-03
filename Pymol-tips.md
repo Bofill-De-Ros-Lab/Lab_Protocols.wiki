@@ -1,6 +1,6 @@
 > ### Import a published structure
-Example 1: structure of DROSHA `fetch 5B16`
-Example 2: structure of AGO2 `fetch 4f3t`
+1. Example 1: structure of DROSHA `fetch 5B16`
+1. Example 2: structure of AGO2 `fetch 4f3t`
 
 
 http://missense3d.bc.ic.ac.uk/~missense3d/
