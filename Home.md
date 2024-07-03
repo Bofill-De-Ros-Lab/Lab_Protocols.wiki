@@ -26,7 +26,7 @@ Welcome to the Lab_Protocols wiki!
 * Inhibition of NHEJ pathway for knock in via HDR
 
 ## Dry lab
-* Pymol
+* [Pymol](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Pymol-tips)
 * [SRA download via fastq-dump](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/fastq%E2%80%90dump)
 * [Alphafold for Multimers](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Alphafold-for-Multimers)
 * [RFDiffusion for Protein Design](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RFDiffusion-for-Protein-Design)
