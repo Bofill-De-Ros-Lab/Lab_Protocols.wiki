@@ -1,7 +1,9 @@
-# http://missense3d.bc.ic.ac.uk/~missense3d/
 ### Import a published structure
-`fetch 5B16 #structure of drosha`
-`fetch 4f3t # ago2`
+`fetch 5B16 #structure of drosha
+fetch 4f3t # ago2`
+
+
+http://missense3d.bc.ic.ac.uk/~missense3d/
 
 # set display --> background --> white
 bg_color white
