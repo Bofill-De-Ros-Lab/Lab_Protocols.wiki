@@ -7,6 +7,10 @@
 2. `fetchAF2 Q9P2E3`
 3. `fetchAF2 uniprot1 uniprot2 ... uniprotN, name1 name2 ... nameN`
 
+> ### Renumber aminoacid residues
+`alter my_model,  resi=str(int(resi)+1297)`
+
+
 ```
 http://missense3d.bc.ic.ac.uk/~missense3d/
 
