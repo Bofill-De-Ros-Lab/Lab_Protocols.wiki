@@ -16,22 +16,33 @@ alter my_model,  resi=str(int(resi)+1297)
 > ### Save as new pdb
 `File > Export Molecule > (settings export)`
 
+> ### Make your model pretty
+```
+# set display --> background --> white
+bg_color white
+set cartoon_fancy_helices, 1
+set cartoon_side_chain_helper, on
+remove solvent
+```
 
+> ### Colors and display
+```
+color gray80
+select rna_bases, resn A+G+U+C
+color orange, resn A+G+U+C
+
+select this_dom, resi 226-347
+select F294_residue, resi 294
+
+show sticks, resi 339
+```
+
+> ### Other tricks
 ```
 http://missense3d.bc.ic.ac.uk/~missense3d/
 
-# set display --> background --> white
-bg_color white
-bg_rgb set to grey80
 
-remove solvent
-set cartoon_fancy_helices, 1
-set cartoon_side_chain_helper, on
 
-color gray70
-select bases, resn A+G+U+C
-color orange, resn A+G+U+C
-# selection to orange
 
 ## Make a new chain
 # Manually click and drag across the residues you wish to alter the chain name of.
@@ -40,15 +51,7 @@ alter (sel),chain='Z'
 
 
 
-show sticks, resi 339
 
-select paz_dom, resi 226-347
-smudge, resi 226-347
-select miRNA, resn A+G+U+C
-select F294_residue, resi 294
-select L339_residue, resi 339
-select R315_residue, resi 315
-select E299_residue, resi 299
 
 select P295_residue, resi 295
 #view sequence of aminoacids
