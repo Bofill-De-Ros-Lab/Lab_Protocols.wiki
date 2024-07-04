@@ -44,6 +44,13 @@ show sticks, resi 339
 2. In the PyMOL command line type: `alter (sel),chain='Z'`
 3. Next, you can create a new selection by `split_chains`
 
+> ### Align structures
+This will report the RMSD of the alignment on the console.
+```
+align 5B16, 2EZ6
+```
+
+
 > ### Other tricks
 ```
 http://missense3d.bc.ic.ac.uk/~missense3d/
@@ -59,8 +66,6 @@ select F310_residue, resi 310
 select R278_residue, resi 278
 
 
-align 5B16, 2EZ6
-select drosha_hel1, resi 1260–1270
 
 
 show sticks, byres all within 5 of miRNA #https://www.youtube.com/watch?v=mBlMI82JRfI
