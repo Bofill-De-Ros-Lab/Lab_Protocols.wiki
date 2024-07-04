@@ -9,7 +9,9 @@
 
 > ### Renumber aminoacid residues
 Example, you want to renumerate all the aminoacids in a chain so the first one is 1298.
-```alter my_model,  resi=str(int(resi)+1297)```
+```
+alter my_model,  resi=str(int(resi)+1297)
+```
 
 > ### Save as new pdb
 `File > Export Molecule > (settings export)`
