@@ -35,6 +35,11 @@ select this_dom, resi 226-347
 select F294_residue, resi 294
 
 show sticks, resi 339
+
+#commands very useful in pymol scripts (to show key residues or hide/remove low confidence residues from the model)
+color blue, chain B and resi 1328
+as sticks, chain B and resi 1328
+remove (chain B and resi 1328)
 ```
 * Or search for peptide sequences: `select pepseq VTLTHLF`.
 * You can view sequence of aminoacids `set seq_view, 1`, or with S button on the lower menu.
@@ -70,10 +75,7 @@ select R278_residue, resi 278
 
 show sticks, byres all within 5 of miRNA #https://www.youtube.com/watch?v=mBlMI82JRfI
 
-#commands
-color blue, chain B and resi 1328
-as sticks, chain B and resi 1328
-remove (chain B and resi 1328)
+
 
 #MUTAGENESIS (https://www.youtube.com/watch?v=M-VCBz83nfs)
 select F310_residue, resi 310
@@ -83,7 +85,6 @@ select residue > Action > Modify > Expand > by 5 A > Action > clean (that improv
 #Hidrogen bonds
 selection Action > Find > Polar contacts > to other atoms in the object
 set h_bond_cutoff_center, 3.0 #strong hidrogen bonds 3 angstroms
-
 
 #visualize or hide multiple models from the same pdb file
 set all_states, on      
