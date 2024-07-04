@@ -36,7 +36,8 @@ select F294_residue, resi 294
 
 show sticks, resi 339
 ```
-Or search for peptide sequences: `select pepseq VTLTHLF`
+* Or search for peptide sequences: `select pepseq VTLTHLF`.
+* You can view sequence of aminoacids `set seq_view, 1`, or with S button on the lower menu.
 
 > ### Make a new chain
 1. Manually click and drag across the residues you wish to alter the chain name of.
@@ -48,8 +49,7 @@ Or search for peptide sequences: `select pepseq VTLTHLF`
 http://missense3d.bc.ic.ac.uk/~missense3d/
 
 select P295_residue, resi 295
-#view sequence of aminoacids
-set seq_view, 1
+
 
 
 
