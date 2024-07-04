@@ -11,6 +11,9 @@
 Example, you want to renumerate all the aminoacids in a chain so the first one is 1298.
 `alter my_model,  resi=str(int(resi)+1297)`
 
+> ### Save as new pdb
+`File > Export Molecule > (settings export)`
+
 
 ```
 http://missense3d.bc.ic.ac.uk/~missense3d/
@@ -33,8 +36,7 @@ color orange, resn A+G+U+C
 # In the PyMOL command line type:
 alter (sel),chain='Z'
 
-## Save as new pdb
-# File > Export Molecule > (settings export)
+
 
 show sticks, resi 339
 
