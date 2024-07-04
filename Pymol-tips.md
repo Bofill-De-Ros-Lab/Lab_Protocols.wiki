@@ -80,24 +80,7 @@ Actions > align > all to this
 ```
 http://missense3d.bc.ic.ac.uk/~missense3d/
 
-select P295_residue, resi 295
-
-
-
-
-#ago1
-select paz_dom, resi 227-346
-select F310_residue, resi 310
-select R278_residue, resi 278
-
-
-
-
 show sticks, byres all within 5 of miRNA #https://www.youtube.com/watch?v=mBlMI82JRfI
-
-
-
-
 
 NUCPLOT software
 ```
