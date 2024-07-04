@@ -36,29 +36,22 @@ select F294_residue, resi 294
 
 show sticks, resi 339
 ```
+Or search for peptide sequences: `select pepseq VTLTHLF`
+
+> ### Make a new chain
+1. Manually click and drag across the residues you wish to alter the chain name of.
+2. In the PyMOL command line type: `alter (sel),chain='Z'`
+3. Next, you can create a new selection by `split_chains`
 
 > ### Other tricks
 ```
 http://missense3d.bc.ic.ac.uk/~missense3d/
 
-
-
-
-## Make a new chain
-# Manually click and drag across the residues you wish to alter the chain name of.
-# In the PyMOL command line type:
-alter (sel),chain='Z'
-
-
-
-
-
 select P295_residue, resi 295
 #view sequence of aminoacids
 set seq_view, 1
 
-# search for peptide sequences
-select pepseq VTLTHLF
+
 
 #ago1
 select paz_dom, resi 227-346
@@ -68,7 +61,7 @@ select R278_residue, resi 278
 
 align 5B16, 2EZ6
 select drosha_hel1, resi 1260–1270
-split_chains
+
 
 show sticks, byres all within 5 of miRNA #https://www.youtube.com/watch?v=mBlMI82JRfI
 
