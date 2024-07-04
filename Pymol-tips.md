@@ -35,12 +35,15 @@ select this_dom, resi 226-347
 select F294_residue, resi 294
 
 show sticks, resi 339
+```
+Additional commands very useful in pymol scripts (to show key residues or hide/remove low confidence residues from the model)
 
-#commands very useful in pymol scripts (to show key residues or hide/remove low confidence residues from the model)
+```
 color blue, chain B and resi 1328
 as sticks, chain B and resi 1328
 remove (chain B and resi 1328)
 ```
+
 * Or search for peptide sequences: `select pepseq VTLTHLF`.
 * You can view sequence of aminoacids `set seq_view, 1`, or with S button on the lower menu.
 
@@ -55,6 +58,23 @@ This will report the RMSD of the alignment on the console.
 align 5B16, 2EZ6
 ```
 
+
+> ### MUTAGENESIS ([https://www.youtube.com/watch?v=M-VCBz83nfs](https://www.youtube.com/watch?v=M-VCBz83nfs))
+```
+select F310_residue, resi 310
+Wizard > Mutagenesis > Protein > Select residue > Select Rotamet (apply)
+select residue > Action > Modify > Expand > by 5 A > Action > clean (that improve conditions arround the mutagenesis)
+
+#Hidrogen bonds
+selection Action > Find > Polar contacts > to other atoms in the object
+set h_bond_cutoff_center, 3.0 #strong hidrogen bonds 3 angstroms
+
+#visualize or hide multiple models from the same pdb file
+set all_states, on      
+set all_states, off
+split_states object 
+Actions > align > all to this
+```
 
 > ### Other tricks
 ```
@@ -77,20 +97,7 @@ show sticks, byres all within 5 of miRNA #https://www.youtube.com/watch?v=mBlMI8
 
 
 
-#MUTAGENESIS (https://www.youtube.com/watch?v=M-VCBz83nfs)
-select F310_residue, resi 310
-Wizard > Mutagenesis > Protein > Select residue > Select Rotamet (apply)
-select residue > Action > Modify > Expand > by 5 A > Action > clean (that improve conditions arround the mutagenesis)
 
-#Hidrogen bonds
-selection Action > Find > Polar contacts > to other atoms in the object
-set h_bond_cutoff_center, 3.0 #strong hidrogen bonds 3 angstroms
-
-#visualize or hide multiple models from the same pdb file
-set all_states, on      
-set all_states, off
-split_states object 
-Actions > align > all to this
 
 NUCPLOT software
 ```
