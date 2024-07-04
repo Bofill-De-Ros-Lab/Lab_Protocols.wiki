@@ -8,6 +8,7 @@
 3. `fetchAF2 uniprot1 uniprot2 ... uniprotN, name1 name2 ... nameN`
 
 > ### Renumber aminoacid residues
+Example, you want to renumerate all the aminoacids in a chain so the first one is 1298.
 `alter my_model,  resi=str(int(resi)+1297)`
 
 
