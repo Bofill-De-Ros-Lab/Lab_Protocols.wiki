@@ -32,6 +32,7 @@ Welcome to the Lab_Protocols wiki!
 * [RFDiffusion for Protein Design](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RFDiffusion-for-Protein-Design)
 * [RNA hybrid functions](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RNA-hybrid-functions)
 * [Rstudio scripts for pyMOL](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/Rstudio-scripts-for-pyMOL)
+* [RFDiffusion resampling of potential binders](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RFDiffusion-resampling-of-potential-binders)
 
 
 
