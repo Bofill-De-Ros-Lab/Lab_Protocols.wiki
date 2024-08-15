@@ -1,6 +1,6 @@
 The AlphaFold2 outputs files `ranked_0_PAE.csv` and `ranked_0_PAE.pdb` can be run in the R scripts attached below by only providing the directory where they are located in `setwd`. The "Key residues selection" script also gives information about the number of key residues and the number of residues within different PAE ranges (PAE 0 - 20). 
 
-Once edited, these two R scripts can be submitted to pyMOL to visualize the overall protein interaction focused on key residues. First, open the `.pdb` file of the interaction. Then, in the command bar of pyMOL: `@drag_the_otput_file_of_hide_residues_with_low_PAE` - press enter - `@drag_the_otput_file_of_key_residues_selection` - press enter
+Once edited, these two R scripts generate `.pml` files in the provided directory, which can be both submitted to pyMOL to visualize the overall protein interaction focused on key residues. First, open the `.pdb` file of the interaction. Then, in the command bar of pyMOL: `@drag_the_otput_file_of_hide_residues_with_low_PAE` - press enter - `@drag_the_otput_file_of_key_residues_selection` - press enter
 
 ## Hide residues with low PAE from the pdb model
 
