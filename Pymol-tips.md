@@ -7,6 +7,9 @@
 2. `fetchAF2 Q9P2E3`
 3. `fetchAF2 uniprot1 uniprot2 ... uniprotN, name1 name2 ... nameN`
 
+> ### Get FASTA sequence
+`print(cmd.get_fastastr('all'))`
+
 > ### Renumber aminoacid residues
 Example, you want to renumerate all the aminoacids in a chain so the first one is 1298.
 ```
