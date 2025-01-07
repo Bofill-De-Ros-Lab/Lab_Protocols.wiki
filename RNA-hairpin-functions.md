@@ -25,8 +25,12 @@ get_hairpin_folding<-function(sequence){
   #secondary_structure<-strsplit(secondary_structure, ' ', fixed=T)[[1]][1]
   return(toString(secondary_structure))
 }
+  ```
+Example: **ref_seq** `TCAGTGCACTACAGAACTTTGT` and **target_seq** `CATGACTATGAGGTCACATGTGCTGCGGTGTGTGCGG`. The output is `.((.((((.((((..(((((((&.)))))))....)))).)))).)).   1,22  :   7,31  (-13.10)`.
 
-getSecondaryStructure<-function(sequence){
+***
+  ```
+  getSecondaryStructure<-function(sequence){
   input_data<-c(paste('>', sep=''), as.character(sequence))
   input_file<-'temp-miRNA-seq.fa'
   unlink(input_file)
