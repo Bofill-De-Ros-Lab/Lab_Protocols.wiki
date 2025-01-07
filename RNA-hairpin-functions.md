@@ -1,4 +1,8 @@
-`if(!require('stringdist')){
+# get_hairpin_folding
+It takes a single RNA string and calculates an RNA duplex using Vienna RNAfold.
+
+  ```
+if(!require('stringdist')){
   install.packages("stringdist")
   require('stringdist')
 }
@@ -58,4 +62,5 @@ getEnergy<-function(sequence){
   }
   return(toString(energy))
 }
-`
+
+  ```
