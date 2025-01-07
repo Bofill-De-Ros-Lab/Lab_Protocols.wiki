@@ -1,6 +1,4 @@
-# get_hairpin_folding
-It takes a single RNA string and calculates an RNA duplex using Vienna RNAfold.
-
+# pre-requisites
   ```
 if(!require('stringdist')){
   install.packages("stringdist")
@@ -8,7 +6,12 @@ if(!require('stringdist')){
 }
 
 library(seqinr)
+  ```
 
+# get_hairpin_folding
+It takes a single RNA string and calculates an RNA duplex using Vienna RNAfold.
+
+  ```
 get_hairpin_folding<-function(sequence){
   input_data<-c(paste('>', sep=''), as.character(sequence))
   input_file<-'temp-miRNA-seq.fa'
