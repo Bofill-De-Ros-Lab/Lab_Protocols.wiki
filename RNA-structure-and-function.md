@@ -4,4 +4,4 @@
 3. Put into perspective implications in the context of population variants or shRNA design.
 4. (Optional) Develop R code to study the impact of variants.
 
-[![](https://markdown-videos-api.jorgenkh.no/youtube/dQw4w9WgXcQ)](https://youtu.be/dQw4w9WgXcQ)
+[![](https://markdown-videos-api.jorgenkh.no/youtube/dQw4w9WgXcQ)](https://www.youtube.com/watch?v=dupzE66J8u4)
