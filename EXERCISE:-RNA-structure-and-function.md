@@ -129,16 +129,28 @@ Predicting the tertiary structure of RNA provides insights into how sequence and
      - A downloadable 3D structure file in PDB format. [Here you have the model generated for Var1.](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/blob/main/RNA-structure-exercise/Var1.pdb)
      - Visualizations of the predicted RNA tertiary structure.
 
-6. **Visualize the Tertiary Structure**  
+5. **Visualize the Tertiary Structure**  
    - Download the PDB file and open it in a molecular visualization tool such as:
      - **PyMOL** ([Download PyMOL](https://pymol.org/)).
      - **ChimeraX** ([Download Chimera](https://www.cgl.ucsf.edu/chimerax/)).
      - **Mol* Viewer** (online: [Mol*](https://molstar.org/)).
 
-7. **Document Your Findings**  
+6. **Document Your Findings**  
    - Save the PDB file for each variant and take screenshots of the 3D structure for reference.
-   - Save the 3D structure elements selected to compose model. It should look like the following example.
+   - Save the 3D structure elements selected to compose model.
+   - Manually check on [RCSB](https://www.rcsb.org/) the RNA original structures that RNAcomposer has used to build your model. 
+   - Document the elements used in the model in a table.
+
+| ID#  | Variant      | RCSB                                       | Structure                                            | 
+| ---- | ------------ | ------------------------------------------ |----------------------------------------------------- | 
+| Var1 | ATAGT / ACTAT| [4KJ1](https://www.rcsb.org/structure/4V9O)| Ribosomal subunit (Escherichia coli)                 | 
+| Var1 | ATAGT / ACTAT| [1VQO](https://www.rcsb.org/structure/1VQO)| Large Ribosomal subunit (Haloarcula marismortui)     |  
+| Var1 | ATAGT / ACTAT| [1NTA](https://www.rcsb.org/structure/1NTA)| Streptomycin RNA-aptamer.                            |  
+| Var1 | ATAGT / ACTAT| ...                                        | ...                                                  | 
+
+**NOTE: **The 3D elements selected to compose model should look like the following example:
 <details>
+
 ```
 3D structure elements selected to compose model 1:
 
@@ -173,6 +185,7 @@ Single Strand SS3p 70 72 UUC )..
 based on 1CSL (1) 1.60[A]
 A 26 28 UUU ).. with homology 66.67%
 ```
+
 </details>
 
 8. **Analyze and Interpret**  
