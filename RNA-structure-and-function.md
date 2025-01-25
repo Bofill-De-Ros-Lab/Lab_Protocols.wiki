@@ -14,13 +14,15 @@
 </details>
 
 ### Introduction
-In this project, we will focus on analyzing a subset of variants that were experimentally tested in the [Lee et al. Nature (2023)](https://www.nature.com/articles/s41586-023-05722-4) study, with the goal of gaining deeper insights into the role of [RNA secondary](https://en.wikipedia.org/wiki/Nucleic_acid_secondary_structure) and tertiary structures in determining Dicer processing efficiency. By leveraging the sequence and structural data associated with these variants, students will investigate how specific sequence motifs, like the GYM motif, and RNA folding patterns influence cleavage site specificity and functionality. The activity will include computational analyses of RNA secondary and tertiary structures using tools such as RNAfold and 3D modeling software, coupled with comparisons of structural predictions to experimental outcomes. Through this work, students will explore how structural features interact with sequence determinants to regulate RNA silencing, enhancing their understanding of RNA structure-function relationships in a biological context.
+In this project, we will focus on analyzing a subset of variants that were experimentally tested in the [Lee et al. Nature (2023)](https://www.nature.com/articles/s41586-023-05722-4) study, with the goal of gaining deeper insights into the role of [RNA secondary](https://en.wikipedia.org/wiki/Nucleic_acid_secondary_structure) and tertiary structures in determining DICER1 processing efficiency. By leveraging the sequence and structural data associated with these variants, you will investigate how specific sequence motifs, like the GYM motif, and RNA folding patterns influence cleavage site specificity and functionality. The activity will include computational analyses of RNA secondary and tertiary structures using tools such as RNAfold and 3D modeling software, coupled with comparisons of structural predictions to experimental outcomes. Through this work, we will explore how structural features interact with sequence determinants to regulate RNA silencing, enhancing their understanding of RNA structure-function relationships in a biological context.
 
 <h3>Analysis of variants in pri-let-7-a </h3>
 
-| Variant    | count_input | count_uncleaved | cleavage_score |
-| ---------- | ----------- |---------------- | -------------- |
-| ATAGT/ACTAT| 22 |11 | 1.633795 |
+| Variant      | count_input | count_uncleaved | cleavage_score | Notes              |
+| ------------ | ----------- |---------------- | -------------- |------------------- |
+| ATAGT / ACTAT| 22          |11               | 1.633795       | Wild-type sequence |
+
+Values obtained from [Supplementary Table 2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-05722-4/MediaObjects/41586_2023_5722_MOESM4_ESM.xlsx)
 
 
 
