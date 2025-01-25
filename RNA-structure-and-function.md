@@ -20,6 +20,12 @@ In this project, we will focus on analyzing a subset of variants that were exper
 
 The original dataset comprises a total of 1,041,903 sequence variants of **pri-let-7-a1**, which were experimentally evaluated using a massively parallel assay to determine cleavage scores for each variant. The cleavage scores for the selected variants provided in this study were sourced from [Supplementary Table 2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-05722-4/MediaObjects/41586_2023_5722_MOESM4_ESM.xlsx). This dataset will serve as a resource for exploring the sequence and structural determinants of DICER1 processing efficiency.
 
+```
+Structure of the library
+TGAGGTAGTAGGTTGT_NNNNN_TTTAGGGTCACACCCACCACTGGGAGATA_NNNNN_ACAATCTACTGTCTTTC
+<--arm-5p------><LIBR5><--LOOP---------------------><LIBR3><--arm-3p------->
+```
+
 | Variant      | count_input | count_uncleaved | cleavage_score | Notes              |
 | ------------ | ----------- |---------------- | -------------- |------------------- |
 | ATAGT / ACTAT| 22          |11               | 1.633795       | Wild-type sequence |
