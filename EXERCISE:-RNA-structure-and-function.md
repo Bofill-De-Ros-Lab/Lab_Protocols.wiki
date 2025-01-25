@@ -132,7 +132,7 @@ Predicting the tertiary structure of RNA provides insights into how sequence and
 6. **Visualize the Tertiary Structure**  
    - Download the PDB file and open it in a molecular visualization tool such as:
      - **PyMOL** ([Download PyMOL](https://pymol.org/)).
-     - **Chimera** ([Download Chimera](https://www.cgl.ucsf.edu/chimera/)).
+     - **ChimeraX** ([Download Chimera](https://www.cgl.ucsf.edu/chimerax/)).
      - **Mol* Viewer** (online: [Mol*](https://molstar.org/)).
 
 7. **Document Your Findings**  
