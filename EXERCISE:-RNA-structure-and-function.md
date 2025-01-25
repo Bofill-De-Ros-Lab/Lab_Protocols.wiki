@@ -120,14 +120,13 @@ Predicting the tertiary structure of RNA provides insights into how sequence and
      - Enter the RNA **sequence** in the designated input field.
      - Enter the RNA **secondary structure** (dot-bracket notation) in the corresponding field.
      - Verify that the sequence and structure lengths match.
+   - Click the **"Compose"** button to start the tertiary structure prediction process.  
+   - Note: Depending on the server's workload, the processing time may vary. You may send the result to your email.
 
-4. **Submit the Job**  
-   - Click the **"Submit"** button to start the tertiary structure prediction process.  
-   - Note: Depending on the server's workload, the processing time may vary.
-
-5. **Retrieve Results**  
+4. **Retrieve Results**  
    - Once the prediction is complete, the results page will display:
-     - A downloadable 3D structure file in PDB format.
+     - The outputs and elements used for the generation of the model.
+     - A downloadable 3D structure file in PDB format. [Here you have the model generated for Var1.](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/blob/main/RNA-structure-exercise/Var1.pdb)
      - Visualizations of the predicted RNA tertiary structure.
 
 6. **Visualize the Tertiary Structure**  
@@ -138,19 +137,8 @@ Predicting the tertiary structure of RNA provides insights into how sequence and
 
 7. **Document Your Findings**  
    - Save the PDB file for each variant and take screenshots of the 3D structure for reference.
-   - Compare tertiary structures across variants to identify differences in folding and potential impacts on functionality.
-
-8. **Analyze and Interpret**  
-   - Evaluate the predicted tertiary structures for patterns, such as:
-     - Changes in the global fold or orientation.
-     - Accessibility of cleavage sites.
-     - Differences in stability or compactness.
-
-9. **Helpful Tips**  
-   - If the secondary structure prediction is uncertain, consider generating multiple dot-bracket inputs and comparing the resulting tertiary structures.
-   - Explore tutorials or guides on RNA tertiary structure analysis if you are unfamiliar with molecular visualization tools.
-
-
+   - Save the 3D structure elements selected to compose model. It should look like the following example.
+<details>
 ```
 3D structure elements selected to compose model 1:
 
@@ -185,3 +173,15 @@ Single Strand SS3p 70 72 UUC )..
 based on 1CSL (1) 1.60[A]
 A 26 28 UUU ).. with homology 66.67%
 ```
+</details>
+
+8. **Analyze and Interpret**  
+   - Evaluate the predicted tertiary structures for patterns, such as:
+     - Changes in the global fold or orientation.
+     - Accessibility of cleavage sites.
+     - Differences in stability or compactness.
+
+9. **Helpful Tips**  
+   - If the secondary structure prediction is uncertain, consider generating multiple dot-bracket inputs and comparing the resulting tertiary structures.
+   - Explore tutorials or guides on RNA tertiary structure analysis if you are unfamiliar with molecular visualization tools.
+
