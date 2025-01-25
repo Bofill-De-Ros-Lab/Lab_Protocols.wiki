@@ -188,6 +188,13 @@ A 26 28 UUU ).. with homology 66.67%
 
 </details>
 
+7. **Model the prediction of the variant to a known pre-let-7a-1 structure**  
+   - Load Pymol and open the prediction from RNAcomposer.
+   - Import from RCSB a cryoEM structure of pri-let-7a-1 in complex with DROSHA and DGCR8 [(**9ASP**)](https://www.rcsb.org/structure/9ASP), use the command `fetch 9ASP`.
+   - Remove from **9ASP** all atoms corresponding to DROSHA and DGCR8, use `remove polymer.protein`.
+
+fetch 7XW2
+
 8. **Analyze and Interpret**  
    - Evaluate the predicted tertiary structures for patterns, such as:
      - Changes in the global fold or orientation.
