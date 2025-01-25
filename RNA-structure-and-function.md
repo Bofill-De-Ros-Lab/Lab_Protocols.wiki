@@ -51,6 +51,7 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 3. **Submit the Sequences**  
    - Paste the sequences into the input box labeled **"Input Sequences"**.
    - Ensure each sequence is formatted correctly (one header and sequence per entry).
+   - Note that RNAfold automatically changes **T** nucleotides for **U** on the final output.
 
 4. **Adjust Parameters (Optional)**  
    - The default settings are typically sufficient for basic folding predictions, but you can explore additional options under _Fold algorithms and basic options_:
