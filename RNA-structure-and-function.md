@@ -83,15 +83,15 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 ![Structure of pre-let-7-a1 illustrated with RNAcanvas](https://raw.githubusercontent.com/Bofill-De-Ros-Lab/Lab_Protocols/refs/heads/main/RNA-structure-exercise/prelet7a1.png)
 > **Figure. pre-let-7-a1 illustrated with RNAcanvas.** Nucleotides from the mature 5p and 3p strands are in uppercase, while nucleotides in the terminal loop are in lower case. Secondary structure bonds formed via Watson-Crick canonical pairing are illustrated as longer sticks, while G:U wobble pairs are illustrated as short sticks. In green, nucleotides analyzed in this study.
 
-8. **Compare and Analyze**  
+8. **Compare and Analyze Secondary Structures**  
    - Compare the secondary structure of the different variants to identify patterns or features that may influence DICER1 processing.
    - Compare the secondary structure of the wild-type variant obtained to the expected secondary structure reported for [let-7 family in Rfam](https://rfam.org/family/RF00027#tabview=tab0), as a result from the aligment and covariation of let-7 sequences across multiple species. 
 
 
 
-10. **Helpful Tips**  
+**Helpful Tips**  
     - If you are analyzing many variants, consider processing them in batches or automating the task using the RNAfold command-line tool (optional).
-    - Use online tools like [Forna](http://rna.tbi.univie.ac.at/forna/) for interactive visualization of secondary structures.
+    - Use online tools like [Forna](http://rna.tbi.univie.ac.at/forna/) for interactive and fast visualization of secondary structures.
 
 
 
