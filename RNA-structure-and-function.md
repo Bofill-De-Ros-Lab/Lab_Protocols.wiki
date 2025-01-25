@@ -6,5 +6,9 @@
 4. (Optional) Develop R code to study the impact of variants.
 </details>
 
+<summary><h2>Introduction to microRNA biogenesis and function</h2></summary>
 [![Introduction to microRNAs](https://img.youtube.com/vi/dupzE66J8u4/default.jpg)](https://youtu.be/dupzE66J8u4)
 [![microRNA biogenesis](https://img.youtube.com/vi/0ZjDn9aaqV8/default.jpg)](https://youtu.be/0ZjDn9aaqV8)
+</details>
+
+
