@@ -91,8 +91,8 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 
 **Helpful Tips**  
 
-    - If you are analyzing many variants, consider processing them in batches or automating the task using the RNAfold command-line tool (optional).
-    - Use online tools like [Forna](http://rna.tbi.univie.ac.at/forna/) for interactive and fast visualization of secondary structures.
+* If you are analyzing many variants, consider processing them in batches or automating the task using the RNAfold command-line tool (optional).
+* Use online tools like [Forna](http://rna.tbi.univie.ac.at/forna/) for interactive and fast visualization of secondary structures.
 
 
 
