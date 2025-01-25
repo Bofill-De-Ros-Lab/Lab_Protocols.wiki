@@ -44,7 +44,7 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 2. **Prepare Your Input Data**  
    - Copy the sequences of the variants you want to analyze. The input format should follow the FASTA format, where each sequence is preceded by a header line starting with `>`:
      ```plaintext
-     >Variant_1
+     >Var1
      TGAGGTAGTAGGTTGTATAGTTTTAGGGTCACACCCACCACTGGGAGATAACTATACAATCTACTGTCTTTC
      ```
 
@@ -62,14 +62,19 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 
 6. **Review the Results**  
    - After processing, the results will display:
-     - **Secondary Structure**: Shown in dot-bracket notation (e.g., `((...))`).
+     - **Secondary Structure**: Shown in [dot-bracket notation](https://wiki.eternagame.org/wiki/Dot-Bracket_Notation) (e.g., `((...))`).
      - **Folding Energy**: Minimum Free Energy (MFE) in kcal/mol.
      - **Structure Visualization**: A graphical representation of the predicted secondary structure.
 
 7. **Download or Save Results**  
-   - Save the predicted structures and MFE values for each variant by either:
-     - Copying the text output to a document or spreadsheet.
-     - Downloading the structure visualization images directly from the website.
+   - Save the predicted structures and MFE values for each variant:
+
+| ID#  | Variant      | Energy      | Structure                                                                | 
+| ---- | ------------ | ----------- |------------------------------------------------------------------------- | 
+| Var1 | ATAGT / ACTAT| -29.10      | .(((((((((((((((((((((.....(((...((((....)))).)))))))))))))))))))))))).. | 
+| Var2 | AGCAC / GTCCT|             |                                                                          | 
+| Var3 | AGCCA / GCAGC|             |                                                                          | 
+
 
 8. **Compare and Analyze**  
    - Compare the folding energy and secondary structure of the different variants to identify patterns or features that may influence Dicer processing.
