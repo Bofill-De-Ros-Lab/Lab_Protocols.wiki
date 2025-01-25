@@ -194,20 +194,35 @@ A 26 28 UUU ).. with homology 66.67%
    - Remove from **9ASP** all atoms corresponding to DROSHA and DGCR8, use `remove polymer.protein`, `remove resn NA+CL+MG+K+CA+ZN+FE` and `remove solvent`.
    - Remove from **9ASP** all atoms corresponding to the lower stem of pri-let-7a-1, `GUUCUCUUCACUGUGGGA` and `CUAACGUGAUAGAAAA`. Use `set seq_view, 1`.
    - Inspect the sequences using `print(cmd.get_fastastr('9ASP'))` and `print(cmd.get_fastastr('Var1'))`.
+
+<details>
+
+```
+>9ASP_E
+UGAGGUAGUAGGUUGUAUAGUUUUCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
+>Var1_A
+UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
+```
+
+**Note that pri-let-7a-1 in the structure 9ASP, has some nucleotides not resolved by cryoEM.**
+
+
+```
+CLUSTAL O(1.2.4) multiple sequence alignment
+
+
+9ASP_E      UGAGGUAGUAGGUUGUAUAGUUUU----------CCACCACUGGGAGAUAACUAUACAAU	50
+Var1_A      UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAU	60
+            ************************          **************************
+
+9ASP_E      CUACUGUCUUUC	62
+Var1_A      CUACUGUCUUUC	72
+            ************
+```
+
+</details>
+
 fetch 7XW2
-```
->9ASP_E
-UGAGGUAGUAGGUUGUAUAGUUUUCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
->Var1_A
-UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
-```
-   - Note that pri-let-7a-1 in the structure 9ASP, has some nucleotides not resolved by cryoEM.
-```
->9ASP_E
-UGAGGUAGUAGGUUGUAUAGUUUUCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
->Var1_A
-UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
-```
 
 8. **Analyze and Interpret**  
    - Evaluate the predicted tertiary structures for patterns, such as:
