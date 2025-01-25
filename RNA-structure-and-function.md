@@ -20,12 +20,6 @@ In this project, we will focus on analyzing a subset of variants that were exper
 
 The original dataset comprises a total of 1,041,903 sequence variants of **pri-let-7-a1**, which were experimentally evaluated using a massively parallel assay to determine cleavage scores for each variant. The cleavage scores for the selected variants provided in this study were sourced from [Supplementary Table 2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-05722-4/MediaObjects/41586_2023_5722_MOESM4_ESM.xlsx). This dataset will serve us as a resource for exploring the sequence and structural determinants of DICER1 processing efficiency.
 
-```
-Structure of the library
-TGAGGTAGTAGGTTGT_NNNNN_TTTAGGGTCACACCCACCACTGGGAGATA_NNNNN_ACAATCTACTGTCTTTC
-<--arm-5p------><LIBR5><--LOOP---------------------><LIBR3><--arm-3p------->
-```
-
 | ID#  | Variant      | count_input | count_uncleaved | cleavage_score | Notes              |
 | ---- | ------------ | ----------- |---------------- | -------------- |------------------- |
 | Var1 | ATAGT / ACTAT| 22          |11               | 1.633795       | Wild-type sequence |
@@ -33,6 +27,12 @@ TGAGGTAGTAGGTTGT_NNNNN_TTTAGGGTCACACCCACCACTGGGAGATA_NNNNN_ACAATCTACTGTCTTTC
 | Var3 | AGCCA / GCAGC| 274         |271              | 0.8618166      | Reduced cleavage   |
 | ...  | NNNNN / NNNNN| ...         |...              | .........      |                    |
 
+> **Table 1: Example of pre-let-7a-1 variants and cleavage scores.**  Note that the library of variants has the following structure, and nucleotides shown in the table correspond to the sequence from 5' to 3' embeded in the positions _LIB5_ and _LIB3_ on the scheme.
+```
+Structure of the library
+TGAGGTAGTAGGTTGT_NNNNN_TTTAGGGTCACACCCACCACTGGGAGATA_NNNNN_ACAATCTACTGTCTTTC
+<--arm-5p------><LIBR5><--LOOP---------------------><LIBR3><--arm-3p------->
+```
 
 ### Secondary structure and energy prediction
 
@@ -82,7 +82,8 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
  - Illustrate your results by drawing the secondary structures using [RNAcanvas](https://rna2drawer.app/), you can highlight there the nucleotides in each variant that may drive changes in _cleavage score_.
 
 ![Structure of pre-let-7-a1 illustrated with RNAcanvas](https://raw.githubusercontent.com/Bofill-De-Ros-Lab/Lab_Protocols/refs/heads/main/RNA-structure-exercise/prelet7a1.png)
-> **Figure. pre-let-7-a1 illustrated with RNAcanvas.** Nucleotides from the mature 5p and 3p strands are in uppercase, while nucleotides in the terminal loop are in lower case. Secondary structure bonds formed via Watson-Crick canonical pairing are illustrated as longer sticks, while G:U wobble pairs are illustrated as short sticks. In green, nucleotides analyzed in this study.
+
+> **Figure 1: pre-let-7-a1 illustrated with RNAcanvas.** Nucleotides from the mature 5p and 3p strands are in uppercase, while nucleotides in the terminal loop are in lower case. Secondary structure bonds formed via Watson-Crick canonical pairing are illustrated as longer sticks, while G:U wobble pairs are illustrated as short sticks. In green, nucleotides analyzed in this study.
 
 8. **Compare and Analyze Secondary Structures**  
    - Compare the secondary structure of the different variants to identify patterns or features that may influence DICER1 processing.
