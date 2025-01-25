@@ -1,18 +1,27 @@
-<details>
-<summary><h3>Intended Learning Objectives</h3></summary>
+<h3>Intended Learning Objectives</h3>
 
-1. Predict the impact of variants miRNA precursor structures and processing.
-2. Apply the concepts of RNA secondary and tertiary structure.
-3. Put into perspective implications in the context of population variants or shRNA design.
-4. (Optional) Develop R code to study the impact of variants.
+> 1. Predict the impact of variants miRNA precursor structures and processing.
+> 2. Apply the concepts of RNA secondary and tertiary structure.
+> 3. Put into perspective implications in the context of population variants or shRNA design.
+> 4. (Optional) Develop R code to study the impact of variants.
 
-</details>
 
 <details>
-<summary><h3>Introduction to microRNA biogenesis and function</h3></summary>
+<summary><h3>Review videos on microRNA biogenesis and function</h3></summary>
 
 [![Introduction to microRNAs](https://img.youtube.com/vi/dupzE66J8u4/default.jpg)](https://youtu.be/dupzE66J8u4)
 [![microRNA biogenesis](https://img.youtube.com/vi/0ZjDn9aaqV8/default.jpg)](https://youtu.be/0ZjDn9aaqV8)
 </details>
+
+<h3>Introduction</h3>
+In this project, we will focus on analyzing a subset of variants that were experimentally tested in the [Lee et al. Nature (2023)](https://www.nature.com/articles/s41586-023-05722-4) study, with the goal of gaining deeper insights into the role of RNA secondary and tertiary structures in determining Dicer processing efficiency. By leveraging the sequence and structural data associated with these variants, students will investigate how specific sequence motifs, like the GYM motif, and RNA folding patterns influence cleavage site specificity and functionality. The activity will include computational analyses of RNA secondary and tertiary structures using tools such as RNAfold and 3D modeling software, coupled with comparisons of structural predictions to experimental outcomes. Through this work, students will explore how structural features interact with sequence determinants to regulate RNA silencing, enhancing their understanding of RNA structure-function relationships in a biological context.
+
+<h3>Analysis of variants in pri-let-7-a </h3>
+
+| Variant    | count_input | count_uncleaved | cleavage_score |
+| ---------- | ----------- |---------------- | -------------- |
+| ATAGT/ACTAT| 22 |11 | 1.633795 |
+
+
 
 
