@@ -97,6 +97,8 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 
 ### Tertiary structure
 
+Predicting the tertiary structure of RNA provides insights into how sequence and secondary structure translate into three-dimensional folding, which can impact RNA functionality and interactions. In this part, you will use RNAcomposer, a web-based tool for RNA tertiary structure prediction, to model the 3D structures of pre-miRNA variants. By integrating secondary structure predictions with sequence information, RNAcomposer generates PDB files that can be visualized and analyzed to explore structural differences between variants. Follow the steps below to predict and analyze the tertiary structures of your pre-miRNA sequences.
+
 1. **Access the RNAcomposer Web Tool**  
    - Open the **RNAcomposer Web Server**: [RNAcomposer](https://rnacomposer.cs.put.poznan.pl/).
 
@@ -111,7 +113,4 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
    >Var1
    UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
    .(((((((((((((((((((((.....(((...((((....)))).))))))))))))))))))))))))..
-
-
-
-
+   ```
