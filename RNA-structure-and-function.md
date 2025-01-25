@@ -66,24 +66,27 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
      - **Folding Energy**: Minimum Free Energy (MFE) in kcal/mol.
      - **Structure Visualization**: A graphical representation of the predicted secondary structure.
 
-7. **Download or Save Results**  
-   - Save the predicted structures and MFE values for each variant:
+7. **Document Your Findings**  
+   - Create a summary table of the results for all variants, including:
+     - Variant ID
+     - Folding energy (kcal/mol)
+     - Predicted secondary structure (dot-bracket notation)
 
 | ID#  | Variant      | Energy      | Structure                                                                | 
 | ---- | ------------ | ----------- |------------------------------------------------------------------------- | 
 | Var1 | ATAGT / ACTAT| -29.10      | .(((((((((((((((((((((.....(((...((((....)))).)))))))))))))))))))))))).. | 
 | Var2 | AGCAC / GTCCT|             |                                                                          | 
 | Var3 | AGCCA / GCAGC|             |                                                                          | 
+  
+ - Illustrate your results by drawing the secondary structures using [RNAcanvas](https://rna2drawer.app/), you can highlight there the nucleotides in each variant that may drive changes in _cleavage score_.
 
 
 8. **Compare and Analyze**  
-   - Compare the folding energy and secondary structure of the different variants to identify patterns or features that may influence Dicer processing.
-
-9. **Document Your Findings**  
    - Create a summary table of the results for all variants, including:
      - Variant ID
-     - Folding energy (kcal/mol)
-     - Predicted secondary structure (dot-bracket notation)
+Compare the the secondary structure of the different variants to identify patterns or features that may influence DICER1 processing.  https://rfam.org/family/RF00027#tabview=tab0
+
+
 
 10. **Helpful Tips**  
     - If you are analyzing many variants, consider processing them in batches or automating the task using the RNAfold command-line tool (optional).
