@@ -90,16 +90,27 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
    - Compare the secondary structure of the different variants to identify patterns or features that may influence DICER1 processing.
    - Compare the secondary structure of the wild-type variant obtained to the expected secondary structure reported for [let-7 family in Rfam](https://rfam.org/family/RF00027#tabview=tab0), as a result from the aligment and covariation of let-7 sequences across multiple species. 
 
-
-
 **Helpful Tips**  
 
 * If you are analyzing many variants, consider processing them in batches or automating the task using a command line execution of [RNAfold on your terminal](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RNA-hairpin-functions) (optional).
 * Use online tools like [Forna](http://rna.tbi.univie.ac.at/forna/) for interactive and fast visualization of secondary structures.
 
+### Tertiary structure
 
+1. **Access the RNAcomposer Web Tool**  
+   - Open the **RNAcomposer Web Server**: [RNAcomposer](https://rnacomposer.cs.put.poznan.pl/).
 
+2. **Prepare Input Data**  
+   - Ensure you have the secondary structure of each pre-miRNA variant in dot-bracket notation (e.g., from RNAfold predictions).  
+   - The input must include:
+     - The RNA sequence. Note that it doesn't take sequences with **T** nucleotides.
+     - The corresponding secondary structure in dot-bracket notation.
 
+   Example:
+   ```plaintext
+   >Var1
+   UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
+   .(((((((((((((((((((((.....(((...((((....)))).))))))))))))))))))))))))..
 
 
 
