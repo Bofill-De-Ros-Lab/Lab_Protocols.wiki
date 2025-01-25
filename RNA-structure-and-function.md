@@ -25,6 +25,7 @@ The original dataset comprises a total of 1,041,903 sequence variants of **pri-l
 | Var1 | ATAGT / ACTAT| 22          |11               | 1.633795       | Wild-type sequence |
 | Var2 | AGCAC / GTCCT| 107         |4                | 18.412163      | Increased cleavage |
 | Var3 | AGCCA / GCAGC| 274         |271              | 0.8618166      | Reduced cleavage   |
+| Var4 | TGCTA / TAGCA| 152         |79               | 1.6302436      | Average cleavage   |
 | ...  | NNNNN / NNNNN| ...         |...              | .........      |                    |
 
 > **Table 1: Example of pre-let-7a-1 variants and cleavage scores.**  Note that the library of variants has the following structure, and nucleotides shown in the table correspond to the sequence from 5' to 3' embeded in the positions _LIB5_ and _LIB3_ on the scheme.
