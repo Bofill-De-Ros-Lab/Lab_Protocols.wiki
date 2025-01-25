@@ -222,7 +222,11 @@ Var1_A      CUACUGUCUUUC	72
 
 </details>
 
-fetch 7XW2
+   - Align the two RNA structures using `align 9ASP, Var1`. Note the RMSD between the two structures.
+
+8. **Model the prediction of the variant to the structure of DICER1 in the dicing state**  
+   - Import from RCSB a cryoEM structure of pre-let-7a-1 in complex with DICER1 [(**7XW2**)](https://www.rcsb.org/structure/7XW2), use the command `fetch 7XW2`.
+   - Use the commands from step 7, to model together **your variant**, **9ASP** and **7XW2**.
 
 8. **Analyze and Interpret**  
    - Evaluate the predicted tertiary structures for patterns, such as:
