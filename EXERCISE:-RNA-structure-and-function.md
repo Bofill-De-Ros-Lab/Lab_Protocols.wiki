@@ -148,7 +148,7 @@ Predicting the tertiary structure of RNA provides insights into how sequence and
 | Var1 | ATAGT / ACTAT| [1NTA](https://www.rcsb.org/structure/1NTA)| Streptomycin RNA-aptamer.                            |  
 | Var1 | ATAGT / ACTAT| ...                                        | ...                                                  | 
 
-**NOTE: **The 3D elements selected to compose model should look like the following example:
+**NOTE:** The 3D elements selected to compose model should look like the following example:
 <details>
 
 ```
