@@ -5,7 +5,9 @@
 3. Put into perspective implications in the context of population variants or shRNA design.
 4. (Optional) Develop R code to study the impact of variants.
 </details>
+
 ***
+
 <details>
 <summary><h2>Introduction to microRNA biogenesis and function</h2></summary>
 
