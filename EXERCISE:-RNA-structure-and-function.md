@@ -13,7 +13,7 @@
 [![microRNA biogenesis](https://img.youtube.com/vi/0ZjDn9aaqV8/default.jpg)](https://youtu.be/0ZjDn9aaqV8)
 </details>
 
-### Introduction
+## Introduction
 In this project, we will focus on analyzing a subset of variants that were experimentally tested in the [Lee et al. Nature (2023)](https://www.nature.com/articles/s41586-023-05722-4) study, with the goal of gaining deeper insights into the role of [RNA secondary](https://en.wikipedia.org/wiki/Nucleic_acid_secondary_structure) and [tertiary](https://en.wikipedia.org/wiki/Nucleic_acid_tertiary_structure) structures in determining DICER1 processing efficiency. By leveraging the sequence and structural data associated with these variants, you will investigate how specific sequence motifs, like the GYM motif, and RNA folding patterns influence cleavage site specificity and functionality. The activity will include computational analyses of RNA secondary and tertiary structures using tools such as RNAfold and 3D modeling software, coupled with comparisons of structural predictions to experimental outcomes. Through this work, we will explore how structural features interact with sequence determinants to regulate RNA silencing, enhancing their understanding of RNA structure-function relationships in a biological context.
 
 ### Selected pri-let-7-a1 variants
@@ -35,7 +35,7 @@ TGAGGTAGTAGGTTGT_NNNNN_TTTAGGGTCACACCCACCACTGGGAGATA_NNNNN_ACAATCTACTGTCTTTC
 <--arm-5p------><LIBR5><--LOOP---------------------><LIBR3><--arm-3p------->
 ```
 
-### Secondary structure and energy prediction
+## Secondary structure and energy prediction
 
 Predicting the folding energy and secondary structure of RNA is a crucial step in understanding how sequence and structural features influence biological processes such as DICER1 processing and miRNA functionality. Next, you will use the RNAfold web tool to analyze the secondary structure and minimum free energy (MFE) of specific sequence variants. This analysis will help you explore how variations in RNA sequence affect structural stability and potential cleavage efficiency. Below are step-by-step instructions to guide you through using the RNAfold web tool for your predictions.
 
@@ -95,7 +95,7 @@ Predicting the folding energy and secondary structure of RNA is a crucial step i
 * If you are analyzing many variants, consider processing them in batches or automating the task using a command line execution of [RNAfold on your terminal](https://github.com/Bofill-De-Ros-Lab/Lab_Protocols/wiki/RNA-hairpin-functions) (optional).
 * Use online tools like [Forna](http://rna.tbi.univie.ac.at/forna/) for interactive and fast visualization of secondary structures.
 
-### Tertiary structure
+## Tertiary structure
 
 Predicting the tertiary structure of RNA provides insights into how sequence and secondary structure translate into three-dimensional folding, which can impact RNA functionality and interactions. In this part, you will use RNAcomposer, a web-based tool for RNA tertiary structure prediction, to model the 3D structures of pre-miRNA variants. By integrating secondary structure predictions with sequence information, RNAcomposer generates PDB files that can be visualized and analyzed to explore structural differences between variants. Follow the steps below to predict and analyze the tertiary structures of your pre-miRNA sequences.
 
@@ -114,3 +114,74 @@ Predicting the tertiary structure of RNA provides insights into how sequence and
    UGAGGUAGUAGGUUGUAUAGUUUUAGGGUCACACCCACCACUGGGAGAUAACUAUACAAUCUACUGUCUUUC
    .(((((((((((((((((((((.....(((...((((....)))).))))))))))))))))))))))))..
    ```
+
+3. **Input Secondary Structure and Sequence**  
+   - In the RNAcomposer interface:
+     - Enter the RNA **sequence** in the designated input field.
+     - Enter the RNA **secondary structure** (dot-bracket notation) in the corresponding field.
+     - Verify that the sequence and structure lengths match.
+
+4. **Submit the Job**  
+   - Click the **"Submit"** button to start the tertiary structure prediction process.  
+   - Note: Depending on the server's workload, the processing time may vary.
+
+5. **Retrieve Results**  
+   - Once the prediction is complete, the results page will display:
+     - A downloadable 3D structure file in PDB format.
+     - Visualizations of the predicted RNA tertiary structure.
+
+6. **Visualize the Tertiary Structure**  
+   - Download the PDB file and open it in a molecular visualization tool such as:
+     - **PyMOL** ([Download PyMOL](https://pymol.org/)).
+     - **Chimera** ([Download Chimera](https://www.cgl.ucsf.edu/chimera/)).
+     - **Mol* Viewer** (online: [Mol*](https://molstar.org/)).
+
+7. **Document Your Findings**  
+   - Save the PDB file for each variant and take screenshots of the 3D structure for reference.
+   - Compare tertiary structures across variants to identify differences in folding and potential impacts on functionality.
+
+8. **Analyze and Interpret**  
+   - Evaluate the predicted tertiary structures for patterns, such as:
+     - Changes in the global fold or orientation.
+     - Accessibility of cleavage sites.
+     - Differences in stability or compactness.
+
+9. **Helpful Tips**  
+   - If the secondary structure prediction is uncertain, consider generating multiple dot-bracket inputs and comparing the resulting tertiary structures.
+   - Explore tutorials or guides on RNA tertiary structure analysis if you are unfamiliar with molecular visualization tools.
+
+
+```
+3D structure elements selected to compose model 1:
+
+Stem D1 2 22 GAGGUAGUAGGUUGUAUAGUU ((((((((((((((((((((( 50 70 AACUAUACAAUCUACUGUCUU )))))))))))))))))))))
+generated by RNAComposer
+
+Stem D2 28 30 GUC ((( 47 49 GAU )))
+based on 4KJ1 (1) 2.90[A]
+A 1724 1726 GUC ((( B 1734 1736 GAU ))) with homology 100.00%
+
+Stem D3 34 37 CCCA (((( 42 45 UGGG ))))
+based on 1VQO (1) 2.20[A]
+0 2104 2107 CCUA (((( 0 2477 2480 UAGG )))) with homology 75.00%
+
+Loop L1 22 28 UUUAGGG (.....( 49 50 UA ))
+based on 1NTA (1) 2.90[A]
+A 7 13 CAUUUGG (.....( B 35 36 CG )) with homology 33.33%
+
+Loop L2 30 34 CACAC (...( 45 47 GAG ).)
+based on 3OXD (1) 3.00[A]
+A 119 123 CGAAC (...( B 158 160 GAG ).) with homology 75.00%
+
+Loop L3 37 42 ACCACU (....)
+based on 2ZJR (1) 2.91[A]
+X 2831 2836 AGCAAU (....) with homology 66.67%
+
+Single Strand SS5p 1 2 UG .(
+based on 4K31 (1) 1.42[A]
+A 25 26 UG .( with homology 100.00%
+
+Single Strand SS3p 70 72 UUC )..
+based on 1CSL (1) 1.60[A]
+A 26 28 UUU ).. with homology 66.67%
+```
