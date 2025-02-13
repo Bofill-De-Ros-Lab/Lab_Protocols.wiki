@@ -5,6 +5,7 @@
 > 3. Put into perspective implications in the context of population variants or shRNA design.
 > 4. (Optional) Develop R code to study the impact of variants.
 
+This exercise is inspired by the article [_Thoughts on how to think (and talk) about RNA structure_](https://www.pnas.org/doi/10.1073/pnas.2112677119)
 
 <details>
 <summary><h3>Review videos on microRNA biogenesis and function</h3></summary>
