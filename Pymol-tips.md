@@ -61,6 +61,11 @@ This will report the RMSD of the alignment on the console.
 align 5B16, 2EZ6
 ```
 
+Alternatively, we can use `super` to align based on geometry rather than sequence.
+```
+super 5B16, 2EZ6
+```
+
 
 > ### MUTAGENESIS ([https://www.youtube.com/watch?v=M-VCBz83nfs](https://www.youtube.com/watch?v=M-VCBz83nfs))
 ```
