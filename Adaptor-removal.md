@@ -1,0 +1,5 @@
+### Cutadapt
+
+### NEBNext kit (DNA Ultra, RNA Ultra and Small RNA methods)
+* Read 1 Adaptor `AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC`
+* Read 2 Adaptor (unusual for small RNAs) `GATCGTCGGACTGTAGAACTCTGAACGTGTAGATCTCGGTGGTCGCCGTATCATT`
