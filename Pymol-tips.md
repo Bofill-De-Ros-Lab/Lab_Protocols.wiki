@@ -54,6 +54,7 @@ remove (chain B and resi 1328)
 1. Manually click and drag across the residues you wish to alter the chain name of.
 2. In the PyMOL command line type: `alter (sel),chain='Z'`
 3. Next, you can create a new selection by `split_chains`
+(can be merged again with create `merged_object, all`)
 
 > ### Align structures
 This will report the RMSD of the alignment on the console.
