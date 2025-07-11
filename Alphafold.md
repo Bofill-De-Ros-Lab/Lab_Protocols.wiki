@@ -1,7 +1,7 @@
 # Alphafold for RNA
 1. Run `python convert_fasta_to_json.py fasta_mir125_Str100.fa`. That will generate onbe json file for each fasta sequence.
 2. Make a folder `input_jsons` and place all json files there.
-3. Run `sbatch submit_sf3_array.sh`
+3. Run `sbatch submit_af3_array.sh`
 
 # Alphafold for Multimers
 1. Log in with your user and password in one of the computers in the Graphics Room ().
