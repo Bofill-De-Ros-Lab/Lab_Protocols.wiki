@@ -23,7 +23,7 @@ getReverseStructure<-function(str, seq){
   ```
 str <- "((((((((..))))))))"
 seq <- ""
-getReverseStructure(pri,seq)
+getReverseStructure(str,seq)
   ```
 Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
 <details>
@@ -53,3 +53,13 @@ Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
 * (0) means 0 violations — all constraints (e.g., forced pairs/unpairs) were satisfied.
 * If (1) appeared, it would mean one hard constraint was violated.
 </details>
+
+## Example 1 - Only structure
+  ```
+str <- "((((((((..))))))))"
+seq <- "AAANNNNNNNNNNNUUUU"
+getReverseStructure(str,seq)
+  ```
+Returns `"AAAGGCGCGAGCGCUUUU    5   d= 1" "GCCUGGCCAUGGCCGGGC   15  (0)" `
+
+
