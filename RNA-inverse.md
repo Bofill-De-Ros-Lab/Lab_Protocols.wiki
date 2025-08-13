@@ -19,7 +19,7 @@ getReverseStructure<-function(str, seq){
 }
   ```
 
-# Example 1 - Only structure
+## Example 1 - Only structure
   ```
 str <- "((((((((..))))))))"
 seq <- ""
