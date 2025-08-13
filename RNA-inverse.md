@@ -90,17 +90,17 @@ These are the designed RNA sequences.
 ***
 
 2. Number column (15, 31)
-* The number of mutations (or the number of steps/moves) needed to reach the final design from the starting sequence
+* The number of mutations (or the number of steps/moves) needed to reach the final design from the starting sequence,
 **OR**
 * The base-pair distance between the initial random sequence’s fold and the target structure, depending on output mode.
 
 ***
 3. Value in parentheses (0.466389)
 When RNAinverse prints a floating-point number in parentheses instead of (0) or d=, it’s generally:
-* The normalized base-pair distance (distance divided by number of base pairs in target)
+* The normalized base-pair distance (distance divided by number of base pairs in target),
 **OR**
 * A cost function value representing how well the final sequence matches the target (lower = better, 0 = perfect match).
-***
+
 Here:
 * (0) = perfect match to target structure.
 * (0.466389) = about 46.6% of the base pairs differ between the predicted fold and the target.
