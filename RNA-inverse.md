@@ -25,7 +25,7 @@ str <- "((((((((..))))))))"
 seq <- ""
 getReverseStructure(str,seq)
   ```
-Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
+Returns `"UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)"`
 <details>
 
 ***
@@ -54,7 +54,7 @@ Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
 * If (1) appeared, it would mean one hard constraint was violated.
 </details>
 
-## Example 1 - Only structure
+## Example 2 - Only structure (with start sequence for the search)
   ```
 str <- "((((((((..))))))))"
 seq <- "AAANNNNNNNNNNNUUUU"
@@ -62,4 +62,10 @@ getReverseStructure(str,seq)
   ```
 Returns `"AAAGGCGCGAGCGCUUUU    5   d= 1" "GCCUGGCCAUGGCCGGGC   15  (0)" `
 
-
+## Example 3 - Only structure with sequence constrains
+  ```
+str <- "((((((((..))))))))"
+seq <- "AAANNNNNNNNNNNUUUU"
+getReverseStructure(str,seq)
+  ```
+Returns `"gaaAGUGCAAGUACuuuc    5   d= 1" "gaaACUCCCUGGAGuuuc    8  (0)" 
