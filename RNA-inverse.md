@@ -41,6 +41,7 @@ Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
 * In some modes, it can also report number of paired bases in the target structure — but with -Fm this column is actually distance before constraint adjustment.
 * Larger numbers → predicted structure is farther from the target.
 
+***
 3. d= 1
 * d= reports the base-pair distance between the predicted MFE structure of the designed sequence and your target structure after the design process.
 * d= 1 means there’s a difference of 1 base pair between the predicted fold and the desired target — i.e., not a perfect match, but very close.
