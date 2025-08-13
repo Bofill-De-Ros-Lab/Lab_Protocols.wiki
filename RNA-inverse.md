@@ -19,3 +19,10 @@ getReverseStructure<-function(str, seq){
 }
   ```
 
+# Example 1 - Only structure
+  ```
+str <- "((((((((..))))))))"
+seq <- ""
+getReverseStructure(pri,seq)
+  ```
+Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
