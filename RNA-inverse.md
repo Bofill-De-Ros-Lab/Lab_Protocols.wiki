@@ -62,13 +62,21 @@ getReverseStructure(str,seq)
   ```
 Returns `"AAAGGCGCGAGCGCUUUU    5   d= 1" "GCCUGGCCAUGGCCGGGC   15  (0)"`
 
-## Example 3 - Only structure with sequence constrains
+## Example 3A - Only structure with sequence constrains
   ```
 str <- "((((((((..))))))))"
-seq <- "AAANNNNNNNNNNNUUUU"
+seq <- "gaaNNNNNNNNNNNuuuc"
 getReverseStructure(str,seq)
   ```
 Returns `"gaaAGUGCAAGUACuuuc    5   d= 1" "gaaACUCCCUGGAGuuuc    8  (0)"`
+
+## Example 3B - Only structure with sequence constrains (violation)
+  ```
+str <- "((((((((..))))))))"
+seq <- "aaaNNNNNNNNNNNuuuc"
+getReverseStructure(str,seq)
+  ```
+Returns `"GaaGUACCUGGGUAuuuc    5   d= 1" "GaaGUGCCCGGGCAuuuc    7  (0)"`
 
 ## Example 4 - Make a new pri-miR-16 scaffold
   ```
