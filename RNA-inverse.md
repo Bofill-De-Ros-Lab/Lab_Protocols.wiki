@@ -31,17 +31,15 @@ Returns `UAAUGUGCAGGUACAUUG    8   d= 1" "GGCGCGCCUUGGCGUGCC   14  (0)`
 ***
 
 1. Sequence
-	•	`UAAUGUGCAGGUACAUUG` and `GGCGCGCCUUGGCGUGCC`
-	•	These are the RNA sequences designed by RNAinverse to (approximately) fold into your target secondary structure.
+* `UAAUGUGCAGGUACAUUG` and `GGCGCGCCUUGGCGUGCC`
+* These are the RNA sequences designed by RNAinverse to (approximately) fold into your target secondary structure.
 
 ***
 
 2. Number column (8 or 14)
-	•	In RNAinverse’s compact output mode, this number is the base-pair distance (or sometimes the Hamming distance for sequence constraints) between the predicted MFE structure of the designed sequence and the target structure before applying constraints.
-	•	In some modes, it can also report number of paired bases in the target structure — but with -Fm this column is actually distance before constraint adjustment.
-	•	Larger numbers → predicted structure is farther from the target.
-
-***
+* In RNAinverse’s compact output mode, this number is the base-pair distance (or sometimes the Hamming distance for sequence constraints) between the predicted MFE structure of the designed sequence and the target structure before applying constraints.
+* In some modes, it can also report number of paired bases in the target structure — but with -Fm this column is actually distance before constraint adjustment.
+* Larger numbers → predicted structure is farther from the target.
 
 3. d= 1
 * d= reports the base-pair distance between the predicted MFE structure of the designed sequence and your target structure after the design process.
