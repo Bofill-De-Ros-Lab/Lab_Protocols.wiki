@@ -1,4 +1,4 @@
-`
+```
 base_dir <- "~/GI_top300/run1/AF3/"
 setwd(base_dir)
 
@@ -60,4 +60,4 @@ write.table(all_results,
             file = paste0("AF3_confidences_","run1","_.tsv"),
             sep = "\t", quote = FALSE, row.names = FALSE)
 
-`
+```
