@@ -14,6 +14,8 @@ This applies to DNA Ultra, RNA Ultra and Small RNA methods.
 * Read 2 Adaptor (unusual for small RNAs) `GATCGTCGGACTGTAGAACTCTGAACGTGTAGATCTCGGTGGTCGCCGTATCATT`
 * [Biostars on NEB adaptors](https://www.biostars.org/p/327802/)
 
+***
+
 ### Cutadapt for RNA-seq
 * REMEMBER: Edit Metadata for `Paired-end` for `1` for R1 and `2` for R2
 * REMEMBER: Edit Metadata for `Sample ID` for `sample_name`
