@@ -11,10 +11,10 @@
 `print(cmd.get_fastastr('all'))`
 
 > ### Split and Merge objects
-`split_chains 5VM9`
-`create 5VM9_v1, 5VM9_A or 5VM9_B`, for example of protein+RNA monomer 1
-`create 5VM9_v2, 5VM9_C or 5VM9_D`, for example of protein+RNA monomer 2
-`delete 5VM9_A`
+1. `split_chains 5VM9`
+2. `create 5VM9_v1, 5VM9_A or 5VM9_B`, for example of protein+RNA monomer 1
+3. `create 5VM9_v2, 5VM9_C or 5VM9_D`, for example of protein+RNA monomer 2
+4. `delete 5VM9_A`
 
 
 
