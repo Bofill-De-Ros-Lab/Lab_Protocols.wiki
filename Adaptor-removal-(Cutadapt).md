@@ -14,7 +14,7 @@ This applies to DNA Ultra, RNA Ultra and Small RNA methods.
 * Read 2 Adaptor (unusual for small RNAs) `GATCGTCGGACTGTAGAACTCTGAACGTGTAGATCTCGGTGGTCGCCGTATCATT`
 * [Biostars on NEB adaptors](https://www.biostars.org/p/327802/)
 
-#### NEBNext Low-bias Small RNA Library Prep Kit
+#### NEBNext Low-bias Small RNA Library Prep Kit (NEw NEB Kit for Small RNAs)
 * Read 1 Adaptor `AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC`
 * Read 2 Adaptor `AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT `
 
