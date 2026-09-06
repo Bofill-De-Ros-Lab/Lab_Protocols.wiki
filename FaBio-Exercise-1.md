@@ -9,6 +9,7 @@ This exercise uses real DepMap data to explore how cancer cell lines depend on t
 ## Learning objectives
 <details>
 <summary>Click to expand:</summary>
+
 By the end of this session, students should be able to:
 
 1. Explain what a CRISPR knockout screen measures, and how a negative dependency score reflects a cell line's reliance on a gene.
@@ -24,28 +25,32 @@ By the end of this session, students should be able to:
 6. Assess whether a gene's dependency profile matches its expected metabolic role, and flag cases where the data hints at something more complex.
 
 7. Relate the CRISPR knockout method behind DepMap to genetic engineering tools, as a preview of F21.
+
 </details>
 
 ## Skills practiced
 <details>
 <summary>Click to expand:</summary>
+
 - Working with a real, messy, large-scale biological dataset (not a toy dataset)
 - Basic pandas operations: filtering, grouping, merging
 - Data visualization for biological interpretation
 - Connecting quantitative results back to mechanistic biology
+
 </details>
 
 ## Step-by-step guide
- 
+
 ### Step 1: Load the data
-Download the DepMap gene effect (dependency score) file and the cell line metadata file (from the [DepMap portal downloads page](https://depmap.org/portal/download/)). Load both into pandas.
- 
+Load the DepMap gene effect (dependency score) file and the cell line metadata file (available from the [DepMap portal downloads page](https://depmap.org/portal/download/)). You'll also be given a guide RNA file listing the sgRNAs used for each gene, along with their genomic coordinates. Load all three into pandas.
+
 ```python
 # pseudo code
 import pandas as pd
- 
+
 dependency_scores = pd.read_csv("CRISPRGeneEffect.csv")   # rows = cell lines, columns = genes
 cell_line_info = pd.read_csv("Model.csv")                 # metadata: cancer type, tissue, etc.
+guide_rna_info = pd.read_csv("guide_rna_coordinates.csv")  # provided: gene, guide RNA sequence, chromosome, coordinates
 ```
 
 ### Step 2: View the dependency scores table
@@ -54,6 +59,7 @@ Look at the first 5 rows and 5 columns to get a feel for the structure before do
 ```python
 dependency_scores.iloc[:5, :5]
 ```
+
 <details>
 <summary>Hint: what should I be checking for?</summary>
 
@@ -75,14 +81,28 @@ Identify the column that matches the cell line ID used in `dependency_scores`, a
 
 </details>
 
-### Step 4: Define the gene list
+### Step 4: View the guide RNA table
+Look at the first 5 rows of `guide_rna_info` to see how genes, guide RNA sequences, and coordinates are structured.
+
+```python
+guide_rna_info.head()
+```
+
+<details>
+<summary>Hint: what am I looking for?</summary>
+
+Identify the column with the gene symbol (used to merge with your dependency data later), and the columns holding chromosome and coordinate — you'll use these in Step 12.
+
+</details>
+
+### Step 5: Define the gene list
 Choose the metabolic genes you want to explore (from the starting set above, or student-chosen based on pathway).
 
 ```python
 genes_of_interest = ["ALDOA", "ALDOB"]
 ```
 
-### Step 5: Plot the distribution of each gene
+### Step 6: Plot the distribution of each gene
 Before filtering or merging anything else, look at the raw distribution of dependency scores for each gene across all cell lines. This gives a first sense of which genes are broadly essential versus context-dependent.
 
 ```python
@@ -96,8 +116,8 @@ A distribution shifted strongly negative (e.g. centered below -0.5) suggests a g
 
 </details>
 
-### Step 6: Statistical descriptors
-Summarize each gene's dependency scores in a table with the median, mean, and standard deviation. This gives a quick numeric complement to the histograms from Step 5.
+### Step 7: Statistical descriptors
+Summarize each gene's dependency scores in a table with the median, mean, and standard deviation. This gives a quick numeric complement to the histograms from Step 6.
 
 ```python
 summary_stats = dependency_scores[genes_of_interest].agg(["median", "mean", "std"]).T
@@ -111,7 +131,7 @@ A low mean/median (strongly negative) with a small standard deviation suggests a
 
 </details>
 
-### Step 7: Correlation between two genes
+### Step 8: Correlation between two genes
 Pick two genes of interest and check whether their dependency scores are correlated across cell lines — this can hint at genes acting in the same pathway or complex.
 
 ```python
@@ -136,7 +156,7 @@ The correlation coefficient (r) ranges from -1 to 1: values close to 1 mean cell
 
 </details>
 
-### Step 8: Average by cell type and re-check the correlation
+### Step 9: Average by cell type and re-check the correlation
 Instead of looking at individual cell lines, average the dependency scores by cell type (using `cell_line_info`) and see whether the correlation between the same two genes holds at this coarser level.
 
 ```python
@@ -153,8 +173,125 @@ print(f"Correlation coefficient: {corr_coef_avg:.2f}, p-value: {p_value_avg:.2e}
 ```
 
 <details>
-<summary>Hint: why would this differ from Step 7?</summary>
+<summary>Hint: why would this differ from Step 8?</summary>
 
 Averaging by cell type reduces noise from individual cell line variability but also reduces your sample size (many cell lines become one point per cell type), which affects the p-value. A correlation that looked weak or noisy at the individual cell line level may look clearer once averaged — or a real relationship can be diluted if averaging mixes cell lines with very different biology within the same cell type.
+
+</details>
+
+### Step 10: Correlation with random subsamples
+Repeat the gene-gene correlation from Step 8, but this time using only a random subset of cell lines, first 100, then 10. This illustrates how sample size affects how reliable a correlation estimate is.
+
+```python
+sample_100 = dependency_scores[[gene_x, gene_y]].sample(n=100, random_state=1)
+plt.scatter(sample_100[gene_x], sample_100[gene_y])
+plt.xlabel(gene_x)
+plt.ylabel(gene_y)
+
+corr_100, p_100 = pearsonr(sample_100[gene_x], sample_100[gene_y])
+print(f"n=100 — correlation coefficient: {corr_100:.2f}, p-value: {p_100:.2e}")
+
+sample_10 = dependency_scores[[gene_x, gene_y]].sample(n=10, random_state=1)
+plt.scatter(sample_10[gene_x], sample_10[gene_y])
+plt.xlabel(gene_x)
+plt.ylabel(gene_y)
+
+corr_10, p_10 = pearsonr(sample_10[gene_x], sample_10[gene_y])
+print(f"n=10 — correlation coefficient: {corr_10:.2f}, p-value: {p_10:.2e}")
+```
+
+<details>
+<summary>Hint: what should I notice comparing n=100, n=10, and the full dataset?</summary>
+
+As sample size shrinks, the correlation coefficient becomes more unstable — rerunning with a different `random_state` can give a noticeably different r value, especially at n=10. The p-value also tends to grow (become less significant) with smaller samples, even when the underlying relationship hasn't changed. This is a good moment to discuss why the full dataset (or a well-powered subset) gives a more trustworthy estimate than a small handful of cell lines.
+
+</details>
+
+### Step 11: Correlate one gene against all others
+Instead of picking a gene pair yourself, compute the correlation between one gene of interest and every other gene in the dataset. This is closer to how researchers actually use DepMap to find functionally related genes.
+
+```python
+target_gene = "PKM"
+
+correlations = dependency_scores.drop(columns=["cell_line_id"]).corrwith(
+    dependency_scores[target_gene]
+)
+
+top_correlated = correlations.sort_values(ascending=False)
+top_correlated.head(10)     # most positively correlated genes
+top_correlated.tail(10)     # most negatively (anti-)correlated genes
+```
+
+<details>
+<summary>Hint: this is slow / how do I check it worked?</summary>
+
+`.corrwith()` computing a correlation against thousands of genes can take a little while — that's expected. As a sanity check, the target gene correlated against itself should appear at the very top of `top_correlated` with a value of 1.0.
+
+</details>
+
+<details>
+<summary>Hint: what does it mean if two genes show up strongly correlated?</summary>
+
+Genes with strongly positive correlated dependency scores often act in the same pathway or protein complex — cell lines that need one tend to need the other. Strongly negatively correlated genes can point to genes with opposing or compensatory roles. Check whether any of your top hits are genes you already know from the course (e.g. other glycolytic enzymes clustering with *PKM*).
+
+</details>
+
+### Step 12: Plot the ranked correlations
+Sort all the gene-gene correlations from Step 11, from most positive to most negative, and plot them by rank. This "waterfall" style plot is a common way to visualize genome-wide correlation results, making it easy to spot the small number of genes with unusually strong positive or negative correlations against the rest of the pack.
+
+```python
+ranked_correlations = correlations.sort_values(ascending=False).reset_index()
+ranked_correlations.columns = ["gene", "correlation"]
+ranked_correlations["rank"] = range(1, len(ranked_correlations) + 1)
+
+plt.figure(figsize=(8, 5))
+plt.scatter(ranked_correlations["rank"], ranked_correlations["correlation"], s=5)
+plt.xlabel("Rank")
+plt.ylabel(f"Correlation coefficient with {target_gene}")
+plt.axhline(0, color="gray", linewidth=0.5)
+```
+
+<details>
+<summary>Hint: what should the shape of this plot look like?</summary>
+
+Most genes should cluster around a correlation near zero, forming a flat middle section. The genes that stand out — at the far left (strongest positive correlation) and far right (strongest negative correlation) — are the ones most likely to be biologically meaningful. This shape is often called a "waterfall plot" in the DepMap literature.
+
+</details>
+
+<details>
+<summary>Hint: how can I label the top hits on the plot?</summary>
+
+You can annotate the top few points with their gene names, e.g. by looping over `ranked_correlations.head(5)` and `ranked_correlations.tail(5)` and calling `plt.annotate(gene, (rank, correlation))` for each.
+
+</details>
+
+### Step 13: Plot correlations by chromosome
+Use the guide RNA file loaded in Step 1, which already includes each gene's chromosome and coordinates, and merge it with the correlation results from Step 11. Plot correlation coefficient (Y axis) against chromosome (X axis). This "Manhattan-style" plot can reveal whether genes with strong correlations to your target gene cluster on a particular chromosome — useful context before this comes up formally in the genetics lectures (F19–21).
+
+```python
+corr_with_chr = ranked_correlations.merge(
+    guide_rna_info[["gene", "chromosome", "coordinate"]].drop_duplicates(subset="gene"),
+    on="gene"
+)
+
+plt.figure(figsize=(10, 5))
+plt.scatter(corr_with_chr["chromosome"], corr_with_chr["correlation"], s=5, alpha=0.5)
+plt.xlabel("Chromosome")
+plt.ylabel(f"Correlation coefficient with {target_gene}")
+plt.axhline(0, color="gray", linewidth=0.5)
+plt.xticks(rotation=90)
+```
+
+<details>
+<summary>Hint: some genes have multiple guide RNAs</summary>
+
+If a gene has more than one sgRNA in `guide_rna_info`, you may see duplicate rows after merging. Use `.drop_duplicates(subset="gene")` (as above) to keep one chromosome/coordinate per gene, since you only need gene-level location for this plot.
+
+</details>
+
+<details>
+<summary>Hint: what should I look for in this plot?</summary>
+
+Genes are scattered across all chromosomes, but if several of your target gene's top-correlated genes happen to sit on the same chromosome — or specifically near the target gene's own location — it can hint at co-regulation (e.g. genes in the same operon-like cluster, or simply genes affected by broader chromosomal-level effects like copy number variation, which is a common confound in DepMap-style analyses).
 
 </details>
