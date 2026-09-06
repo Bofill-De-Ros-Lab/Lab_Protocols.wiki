@@ -79,7 +79,7 @@ Identify the column that matches the cell line ID used in `dependency_scores`, a
 Choose the metabolic genes you want to explore (from the starting set above, or student-chosen based on pathway).
 
 ```python
-genes_of_interest = ["HK2", "PFKM", "PKM", "CS", "SDHA", "G6PD", "FASN"]
+genes_of_interest = ["ALDOA", "ALDOB"]
 ```
 
 ### Step 5: Plot the distribution of each gene
@@ -96,9 +96,17 @@ A distribution shifted strongly negative (e.g. centered below -0.5) suggests a g
 
 </details>
 
-### Step 2: Define the gene list
-Choose the metabolic genes you want to explore (from the starting set above, or student-chosen based on pathway).
- 
+### Step 6: Statistical descriptors
+Summarize each gene's dependency scores in a table with the median, mean, and standard deviation. This gives a quick numeric complement to the histograms from Step 5.
+
 ```python
-genes_of_interest = ["ALDOA", "ALDOB"]
+summary_stats = dependency_scores[genes_of_interest].agg(["median", "mean", "std"]).T
+summary_stats
 ```
+
+<details>
+<summary>Hint: how do I read this table?</summary>
+
+A low mean/median (strongly negative) with a small standard deviation suggests a gene that's consistently essential across cell lines. A similarly low mean but a large standard deviation suggests the gene is essential in some cell lines but not others — a pattern worth following up on in later steps.
+
+</details>
