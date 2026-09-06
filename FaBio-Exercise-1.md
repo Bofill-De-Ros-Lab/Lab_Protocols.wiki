@@ -8,7 +8,7 @@ This exercise uses real DepMap data to explore how cancer cell lines depend on t
 
 ## Learning objectives
 <details>
-<summary>Click to expand: hint</summary>
+<summary>Click to expand:</summary>
 By the end of this session, students should be able to:
 
 1. Explain what a CRISPR knockout screen measures, and how a negative dependency score reflects a cell line's reliance on a gene.
@@ -25,3 +25,25 @@ By the end of this session, students should be able to:
 
 7. Relate the CRISPR knockout method behind DepMap to genetic engineering tools, as a preview of F21.
 </details>
+
+## Skills practiced
+<details>
+<summary>Click to expand:</summary>
+- Working with a real, messy, large-scale biological dataset (not a toy dataset)
+- Basic pandas operations: filtering, grouping, merging
+- Data visualization for biological interpretation
+- Connecting quantitative results back to mechanistic biology
+</details>
+
+## Step-by-step guide
+ 
+### Step 1: Load the data
+Download the DepMap gene effect (dependency score) file and the cell line metadata file (from the [DepMap portal downloads page](https://depmap.org/portal/download/)). Load both into pandas.
+ 
+```python
+# pseudo code
+import pandas as pd
+ 
+dependency_scores = pd.read_csv("CRISPRGeneEffect.csv")   # rows = cell lines, columns = genes
+cell_line_info = pd.read_csv("Model.csv")                 # metadata: cancer type, tissue, etc.
+```
