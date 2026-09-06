@@ -47,3 +47,58 @@ import pandas as pd
 dependency_scores = pd.read_csv("CRISPRGeneEffect.csv")   # rows = cell lines, columns = genes
 cell_line_info = pd.read_csv("Model.csv")                 # metadata: cancer type, tissue, etc.
 ```
+
+### Step 2: View the dependency scores table
+Look at the first 5 rows and 5 columns to get a feel for the structure before doing anything else.
+
+```python
+dependency_scores.iloc[:5, :5]
+```
+<details>
+<summary>Hint: what should I be checking for?</summary>
+
+Confirm what the first column is (usually a cell line ID) and how gene columns are named — this affects how you'll filter for genes later.
+
+</details>
+
+### Step 3: View the cell line metadata table
+Do the same for the metadata file.
+
+```python
+cell_line_info.iloc[:5, :5]
+```
+
+<details>
+<summary>Hint: what am I looking for?</summary>
+
+Identify the column that matches the cell line ID used in `dependency_scores`, and the column that holds cancer type / tissue — you'll need both later to merge and group the data.
+
+</details>
+
+### Step 4: Define the gene list
+Choose the metabolic genes you want to explore (from the starting set above, or student-chosen based on pathway).
+
+```python
+genes_of_interest = ["HK2", "PFKM", "PKM", "CS", "SDHA", "G6PD", "FASN"]
+```
+
+### Step 5: Plot the distribution of each gene
+Before filtering or merging anything else, look at the raw distribution of dependency scores for each gene across all cell lines. This gives a first sense of which genes are broadly essential versus context-dependent.
+
+```python
+dependency_scores[genes_of_interest].hist(bins=30, figsize=(10, 8))
+```
+
+<details>
+<summary>Hint: what am I looking for?</summary>
+
+A distribution shifted strongly negative (e.g. centered below -0.5) suggests a gene that's broadly essential across most cell lines. A distribution spread across a wide range, or with a second peak/bump, suggests the gene matters a lot in some cell lines and little in others — worth investigating further in the next steps.
+
+</details>
+
+### Step 2: Define the gene list
+Choose the metabolic genes you want to explore (from the starting set above, or student-chosen based on pathway).
+ 
+```python
+genes_of_interest = ["ALDOA", "ALDOB"]
+```
