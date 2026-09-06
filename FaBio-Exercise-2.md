@@ -17,16 +17,54 @@ By the end of this session, students should be able to:
 4. Communicate a data-driven biological conclusion clearly and concisely to peers, within a strict time limit.
 5. Critically engage with other groups' presentations by comparing their assigned gene's dependency pattern to their own.
 </details>
+
 ## Skills practiced
- 
+ <summary>Click to expand:</summary>
 - Independent application of a previously learned analytical workflow
 - Scientific communication: distilling an analysis into a short, focused presentation
 - Comparing and contrasting results across groups to build a broader picture of pathway-level dependency
-## Group structure
+</details>
+
+## Groups
  
-- Each group is assigned one gene from the metabolic gene list (or a related gene not covered in Exercise 1, to encourage independent reasoning).
-- Groups repeat the core workflow from Exercise 1 (histogram, summary statistics, correlation with 1–2 other genes, and — if time allows — the genome-wide correlation and chromosome plot).
-- Groups do not follow the guided step-by-step notebook this time; they use it as a reference if needed.
+| Hold | Subgroup | Gene | Pathway |
+|------|----------|------|---------|
+| 1 | 1 | HK2 | Glycolysis |
+| 1 | 2 | G6PD | Pentose phosphate pathway |
+| 1 | 3 | CS | TCA cycle |
+| 1 | 4 | GLUD1 | Amino acid metabolism |
+| 1 | 5 | FASN | Fatty acid synthesis |
+| 2 | 1 | GPI | Glycolysis |
+| 2 | 2 | PGD | Pentose phosphate pathway |
+| 2 | 3 | ACO2 | TCA cycle |
+| 2 | 4 | GOT2 | Amino acid metabolism |
+| 2 | 5 | ACACA | Fatty acid synthesis |
+| 3 | 1 | PFKM | Glycolysis |
+| 3 | 2 | TKT | Pentose phosphate pathway |
+| 3 | 3 | IDH2 | TCA cycle |
+| 3 | 4 | GLS | Amino acid metabolism |
+| 3 | 5 | SCD | Fatty acid synthesis |
+| 4 | 1 | ALDOA | Glycolysis |
+| 4 | 2 | TALDO1 | Pentose phosphate pathway |
+| 4 | 3 | OGDH | TCA cycle |
+| 4 | 4 | CPT1A | Fatty acid degradation |
+| 4 | 5 | HMGCR | Lipid synthesis (steroids) |
+| 5 | 1 | GAPDH | Glycolysis |
+| 5 | 2 | PCK1 | Gluconeogenesis |
+| 5 | 3 | SDHA | Oxidative phosphorylation |
+| 5 | 4 | ACOX1 | Fatty acid degradation |
+| 5 | 5 | SQLE | Lipid synthesis (steroids) |
+| 6 | 1 | PGK1 | Glycolysis |
+| 6 | 2 | FBP1 | Gluconeogenesis |
+| 6 | 3 | FH | TCA cycle |
+| 6 | 4 | HADHA | Fatty acid degradation |
+| 6 | 5 | APOB | Lipoproteins |
+| 7 | 1 | ENO1 | Glycolysis |
+| 7 | 2 | G6PC | Gluconeogenesis |
+| 7 | 3 | MDH2 | TCA cycle |
+| 7 | 4 | ASS1 | Amino acid metabolism |
+| 7 | 5 | LDLR | Lipoproteins | 
+
 ## Presentation guidelines (5 minutes per group)
  
 Each group should prepare a short PowerPoint (3–5 slides) covering:
