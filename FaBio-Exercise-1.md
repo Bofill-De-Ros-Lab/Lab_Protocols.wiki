@@ -110,3 +110,51 @@ summary_stats
 A low mean/median (strongly negative) with a small standard deviation suggests a gene that's consistently essential across cell lines. A similarly low mean but a large standard deviation suggests the gene is essential in some cell lines but not others — a pattern worth following up on in later steps.
 
 </details>
+
+### Step 7: Correlation between two genes
+Pick two genes of interest and check whether their dependency scores are correlated across cell lines — this can hint at genes acting in the same pathway or complex.
+
+```python
+from scipy.stats import pearsonr
+import matplotlib.pyplot as plt
+
+gene_x = "PKM"
+gene_y = "HK2"
+
+plt.scatter(dependency_scores[gene_x], dependency_scores[gene_y])
+plt.xlabel(gene_x)
+plt.ylabel(gene_y)
+
+corr_coef, p_value = pearsonr(dependency_scores[gene_x], dependency_scores[gene_y])
+print(f"Correlation coefficient: {corr_coef:.2f}, p-value: {p_value:.2e}")
+```
+
+<details>
+<summary>Hint: how do I interpret the correlation coefficient and p-value?</summary>
+
+The correlation coefficient (r) ranges from -1 to 1: values close to 1 mean cell lines that depend heavily on one gene also tend to depend heavily on the other; values close to -1 mean the opposite; values near 0 mean no linear relationship. The p-value tells you whether the observed correlation is statistically significant — a small p-value (e.g. below 0.05) suggests the correlation is unlikely to be due to chance, but with hundreds of cell lines even weak correlations can come out significant, so look at the r value itself, not just the p-value.
+
+</details>
+
+### Step 8: Average by cell type and re-check the correlation
+Instead of looking at individual cell lines, average the dependency scores by cell type (using `cell_line_info`) and see whether the correlation between the same two genes holds at this coarser level.
+
+```python
+merged_for_avg = dependency_scores.merge(cell_line_info, on="cell_line_id")
+
+avg_by_cell_type = merged_for_avg.groupby("cell_type")[[gene_x, gene_y]].mean()
+
+plt.scatter(avg_by_cell_type[gene_x], avg_by_cell_type[gene_y])
+plt.xlabel(f"{gene_x} (mean by cell type)")
+plt.ylabel(f"{gene_y} (mean by cell type)")
+
+corr_coef_avg, p_value_avg = pearsonr(avg_by_cell_type[gene_x], avg_by_cell_type[gene_y])
+print(f"Correlation coefficient: {corr_coef_avg:.2f}, p-value: {p_value_avg:.2e}")
+```
+
+<details>
+<summary>Hint: why would this differ from Step 7?</summary>
+
+Averaging by cell type reduces noise from individual cell line variability but also reduces your sample size (many cell lines become one point per cell type), which affects the p-value. A correlation that looked weak or noisy at the individual cell line level may look clearer once averaged — or a real relationship can be diluted if averaging mixes cell lines with very different biology within the same cell type.
+
+</details>
