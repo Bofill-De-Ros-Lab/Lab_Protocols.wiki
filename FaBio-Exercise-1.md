@@ -8,6 +8,7 @@ This exercise uses real DepMap data to explore how cancer cell lines depend on t
 
 ## Learning objectives
 <details>
+<summary>Click to expand: hint</summary>
 By the end of this session, students should be able to:
 
 1. Explain what a CRISPR knockout screen measures, and how a negative dependency score reflects a cell line's reliance on a gene.
