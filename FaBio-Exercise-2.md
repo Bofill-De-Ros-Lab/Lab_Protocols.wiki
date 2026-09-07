@@ -19,6 +19,7 @@ By the end of this session, students should be able to:
 </details>
 
 ## Skills practiced
+<details>
  <summary>Click to expand:</summary>
 - Independent application of a previously learned analytical workflow
 - Scientific communication: distilling an analysis into a short, focused presentation
